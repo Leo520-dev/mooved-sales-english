@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOOVED 销售英语表达 - 加纳户储专业版</title>
+<style>
+/* ========== THEME 1: Duolingo Green ========== */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f7;
+  --bg-card: #ffffff;
+  --bg-sidebar: #f0f4f0;
+  --bg-hover: #e8f5e9;
+  --text-primary: #2b2b2b;
+  --text-secondary: #6b6b6b;
+  --text-muted: #afafaf;
+  --accent: #58cc02;
+  --accent-glow: rgba(88,204,2,0.1);
+  --accent2: #ff9600;
+  --success: #58cc02;
+  --warning: #ff9600;
+  --danger: #ff4b4b;
+  --border: #e5e5e5;
+  --border-light: #f0f0f0;
+  --radius: 16px;
+  --radius-sm: 8px;
+  --shadow: 0 2px 8px rgba(0,0,0,0.06);
+  --sidebar-w: 260px;
+  --card-left-bar: #58cc02;
+  --btn-text-on-accent: #fff;
+  --chip-text-on-accent: #fff;
+  --hm-l0: #ebedf0;
+  --hm-l1: #c8e6c9;
+  --hm-l2: #81c784;
+  --hm-l3: #4caf50;
+  --hm-l4: #2e7d32;
+}
+body[data-theme="quizlet"] {
+  --bg-primary: #f9f7fc; --bg-secondary: #ffffff; --bg-card: #ffffff;
+  --bg-sidebar: #f3eff9; --bg-hover: #ede4ff; --text-primary: #2d2046;
+  --text-secondary: #695f7d; --text-muted: #a098b2; --accent: #4257b2;
+  --accent-glow: rgba(66,87,178,0.08); --accent2: #ffcd1f; --success: #58a55c;
+  --warning: #f0a030; --danger: #e05050; --border: #e5dfee; --border-light: #f0ecf5;
+  --radius: 14px; --radius-sm: 7px; --shadow: 0 2px 12px rgba(66,87,178,0.08);
+  --card-left-bar: #4257b2; --btn-text-on-accent: #fff; --chip-text-on-accent: #fff;
+  --hm-l0: #ebedf0; --hm-l1: #d1c4e9; --hm-l2: #9575cd; --hm-l3: #5c6bc0; --hm-l4: #3949ab;
+}
+body[data-theme="anki"] {
+  --bg-primary: #faf9f7; --bg-secondary: #f3f2ef; --bg-card: #ffffff;
+  --bg-sidebar: #f0efec; --bg-hover: #e8e7e3; --text-primary: #1a1a1a;
+  --text-secondary: #5c5b58; --text-muted: #949390; --accent: #3069b3;
+  --accent-glow: rgba(48,105,179,0.08); --accent2: #e8a838; --success: #4caf50;
+  --warning: #e8a838; --danger: #d1544a; --border: #e2e1dd; --border-light: #eeedea;
+  --radius: 8px; --radius-sm: 4px; --shadow: 0 1px 4px rgba(0,0,0,0.04);
+  --card-left-bar: #3069b3; --btn-text-on-accent: #fff; --chip-text-on-accent: #fff;
+  --hm-l0: #eeedea; --hm-l1: #bbdefb; --hm-l2: #64b5f6; --hm-l3: #42a5f5; --hm-l4: #1e88e5;
+}
+body[data-theme="notion"] {
+  --bg-primary: #191919; --bg-secondary: #202020; --bg-card: #252525;
+  --bg-sidebar: #161616; --bg-hover: #2d2d2d; --text-primary: #e6e6e6;
+  --text-secondary: #999999; --text-muted: #666666; --accent: #529cca;
+  --accent-glow: rgba(82,156,202,0.12); --accent2: #e16259; --success: #6fbf73;
+  --warning: #e8b84b; --danger: #e16259; --border: #2f2f2f; --border-light: #353535;
+  --radius: 6px; --radius-sm: 3px; --shadow: 0 2px 8px rgba(0,0,0,0.3);
+  --card-left-bar: #529cca; --btn-text-on-accent: #191919; --chip-text-on-accent: #191919;
+  --hm-l0: #2d2d2d; --hm-l1: #1a3a4a; --hm-l2: #1a5a7a; --hm-l3: #2a7aaa; --hm-l4: #529cca;
+}
+body[data-theme="memrise"] {
+  --bg-primary: #0b0e1a; --bg-secondary: #111627; --bg-card: #171d33;
+  --bg-sidebar: #090c17; --bg-hover: #1e2540; --text-primary: #e2e6f2;
+  --text-secondary: #8e96b5; --text-muted: #5a6280; --accent: #6c5ce7;
+  --accent-glow: rgba(108,92,231,0.2); --accent2: #00d2ff; --success: #00e676;
+  --warning: #ffab40; --danger: #ff5252; --border: #1e2540; --border-light: #262d4a;
+  --radius: 12px; --radius-sm: 6px; --shadow: 0 4px 20px rgba(0,0,0,0.4);
+  --card-left-bar: #6c5ce7; --btn-text-on-accent: #fff; --chip-text-on-accent: #fff;
+  --hm-l0: #1e2540; --hm-l1: #2a1a5a; --hm-l2: #4a2a9a; --hm-l3: #5c3ac0; --hm-l4: #7c5cf0;
+}
+
+/* ========== GLOBAL ========== */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg-primary, #ffffff);color:var(--text-primary, #2b2b2b);min-height:100vh;display:flex;flex-direction:column;transition:background 0.3s,color 0.3s}
+
+/* ========== HEADER ========== */
+.header{background:var(--bg-sidebar, #f0f4f0);border-bottom:1px solid var(--border, #e5e5e5);padding:0 20px;height:56px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;position:sticky;top:0;z-index:100;gap:12px;transition:background 0.3s,border-color 0.3s}
+.header-brand{display:flex;align-items:center;gap:8px;font-size:1.15rem;font-weight:700;color:var(--accent, #58cc02);letter-spacing:-0.3px;white-space:nowrap;flex-shrink:0}
+.header-brand .dot{width:9px;height:9px;background:var(--accent, #58cc02);border-radius:50%;box-shadow:0 0 10px var(--accent, #58cc02)}
+.search-wrap{flex:1;max-width:360px;position:relative;margin:0 8px}
+.search-wrap input{width:100%;padding:7px 36px 7px 14px;border-radius:20px;border:1px solid var(--border-light, #f0f0f0);background:var(--bg-card, #ffffff);color:var(--text-primary, #2b2b2b);font-size:0.85rem;outline:none;transition:all 0.2s}
+.search-wrap input:focus{border-color:var(--accent, #58cc02);box-shadow:0 0 0 3px var(--accent-glow, rgba(88,204,2,0.1))}
+.search-wrap .search-clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-muted, #afafaf);cursor:pointer;font-size:1rem;line-height:1;padding:2px;display:none}
+.search-wrap .search-clear.visible{display:block}
+.theme-btns{display:flex;gap:6px;flex-shrink:0}
+.theme-btn{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:all 0.2s;position:relative}
+.theme-btn:hover{transform:scale(1.15);box-shadow:0 0 12px var(--accent-glow, rgba(88,204,2,0.1))}
+.theme-btn.active{border-color:var(--text-primary, #2b2b2b);box-shadow:0 0 0 2px var(--accent, #58cc02)}
+.theme-btn.t-duolingo{background:#58cc02}
+.theme-btn.t-quizlet{background:#4257b2}
+.theme-btn.t-anki{background:#3069b3}
+.theme-btn.t-notion{background:#191919;border:2px solid #529cca}
+.theme-btn.t-memrise{background:linear-gradient(135deg,#6c5ce7,#00d2ff)}
+.header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+
+/* ========== BUTTONS ========== */
+.btn{display:inline-flex;align-items:center;gap:5px;padding:7px 14px;border-radius:var(--radius-sm, 8px);border:1px solid var(--border-light, #f0f0f0);background:var(--bg-card, #ffffff);color:var(--text-primary, #2b2b2b);cursor:pointer;font-size:0.85rem;font-weight:500;transition:all 0.2s;white-space:nowrap}
+.btn:hover{background:var(--bg-hover, #e8f5e9);border-color:var(--accent, #58cc02)}
+.btn-accent{background:var(--accent, #58cc02);color:var(--btn-text-on-accent, #fff);border-color:var(--accent, #58cc02);font-weight:600}
+.btn-accent:hover{filter:brightness(1.1)}
+.btn-sm{padding:5px 10px;font-size:0.8rem}
+.btn-xs{padding:3px 8px;font-size:0.7rem;border-radius:4px}
+.btn-icon{width:32px;height:32px;padding:0;justify-content:center;border-radius:50%}
+
+/* ========== LAYOUT ========== */
+.main-layout{display:flex;flex:1;overflow:hidden}
+
+/* ========== SIDEBAR ========== */
+.sidebar{width:var(--sidebar-w);background:var(--bg-sidebar, #f0f4f0);border-right:1px solid var(--border, #e5e5e5);display:flex;flex-direction:column;overflow-y:auto;flex-shrink:0;padding:8px 0;transition:background 0.3s,border-color 0.3s}
+.sidebar-section{padding:8px 16px;font-size:0.68rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted, #afafaf);font-weight:600}
+.sidebar-item{display:flex;align-items:center;gap:8px;padding:9px 18px;cursor:pointer;color:var(--text-secondary, #6b6b6b);font-size:0.88rem;transition:all 0.2s;border-left:3px solid transparent;user-select:none}
+.sidebar-item:hover{color:var(--text-primary, #2b2b2b);background:var(--bg-hover, #e8f5e9)}
+.sidebar-item.active{color:var(--accent, #58cc02);background:var(--accent-glow, rgba(88,204,2,0.1));border-left-color:var(--accent, #58cc02)}
+.sidebar-item .count{margin-left:auto;font-size:0.72rem;color:var(--text-muted, #afafaf);background:var(--bg-card, #ffffff);padding:2px 8px;border-radius:10px}
+.sidebar-item.home{font-weight:600}
+.sidebar-stats{margin:10px 14px;padding:12px;background:var(--bg-card, #ffffff);border-radius:var(--radius, 16px);border:1px solid var(--border, #e5e5e5);transition:background 0.3s,border-color 0.3s;text-align:center}
+.sidebar-stats .stat-label{font-size:0.7rem;color:var(--text-muted, #afafaf);margin-bottom:3px}
+.sidebar-stats .stat-value{font-size:1.4rem;font-weight:700;color:var(--accent, #58cc02)}
+.progress-ring-wrap{position:relative;display:inline-block;margin:8px 0 4px}
+.progress-ring-wrap .ring-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:1.3rem;font-weight:700;color:var(--accent, #58cc02)}
+.sidebar-stats .stat-review{margin-top:6px;font-size:0.78rem;color:var(--text-secondary, #6b6b6b)}
+.sidebar-stats .stat-review span{color:var(--warning);font-weight:700;font-size:1.1rem}
+
+/* ========== CONTENT ========== */
+.content{flex:1;overflow-y:auto;padding:16px 24px;display:flex;flex-direction:column;gap:12px}
+
+/* ========== BREADCRUMB ========== */
+.breadcrumb{display:flex;align-items:center;gap:6px;font-size:0.78rem;color:var(--text-muted, #afafaf);flex-wrap:wrap}
+.breadcrumb a{color:var(--text-secondary, #6b6b6b);text-decoration:none;cursor:pointer;transition:color 0.2s}
+.breadcrumb a:hover{color:var(--accent, #58cc02)}
+.breadcrumb .sep{color:var(--text-muted, #afafaf)}
+.breadcrumb .current{color:var(--accent, #58cc02);font-weight:500}
+
+/* ========== TABS ========== */
+.content-tabs{display:flex;gap:3px;background:var(--bg-card, #ffffff);border-radius:var(--radius, 16px);padding:3px;align-self:flex-start;border:1px solid var(--border, #e5e5e5);transition:background 0.3s,border-color 0.3s}
+.content-tab{padding:7px 16px;border-radius:6px;cursor:pointer;font-size:0.83rem;color:var(--text-secondary, #6b6b6b);transition:all 0.2s;border:none;background:none;font-weight:500}
+.content-tab:hover{color:var(--text-primary, #2b2b2b)}
+.content-tab.active{background:var(--bg-hover, #e8f5e9);color:var(--accent, #58cc02)}
+
+/* ========== FILTERS ========== */
+.filter-bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.filter-chip{padding:5px 12px;border-radius:20px;border:1px solid var(--border-light, #f0f0f0);background:var(--bg-card, #ffffff);color:var(--text-secondary, #6b6b6b);cursor:pointer;font-size:0.78rem;transition:all 0.2s;user-select:none}
+.filter-chip:hover{border-color:var(--accent, #58cc02);color:var(--text-primary, #2b2b2b)}
+.filter-chip.active{background:var(--accent, #58cc02);color:var(--chip-text-on-accent, #fff);border-color:var(--accent, #58cc02);font-weight:600}
+
+/* ========== DAILY QUOTE ========== */
+.daily-quote{background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);padding:20px 24px;position:relative;overflow:hidden;transition:background 0.3s,border-color 0.3s}
+.daily-quote::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--accent, #58cc02);border-radius:4px 0 0 4px}
+.daily-quote .dq-label{font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent, #58cc02);font-weight:700;margin-bottom:8px}
+.daily-quote .dq-en{font-size:1.3rem;font-weight:600;color:var(--text-primary, #2b2b2b);margin-bottom:6px;line-height:1.5}
+.daily-quote .dq-zh{font-size:0.9rem;color:var(--text-secondary, #6b6b6b);margin-bottom:8px}
+.daily-quote .dq-meta{display:flex;gap:8px;align-items:center}
+.daily-quote .dq-cat{font-size:0.7rem;padding:2px 10px;border-radius:10px;background:var(--accent-glow, rgba(88,204,2,0.1));color:var(--accent, #58cc02)}
+
+/* ========== HEATMAP ========== */
+.heatmap-wrap{margin:8px 0 2px}
+.heatmap-wrap .hm-title{font-size:0.78rem;color:var(--text-secondary, #6b6b6b);margin-bottom:6px;font-weight:600}
+.heatmap-grid{display:flex;gap:3px}
+.heatmap-week{display:flex;flex-direction:column;gap:3px}
+.heatmap-cell{width:13px;height:13px;border-radius:2px;background:var(--hm-l0, #ebedf0);cursor:default;transition:background 0.2s}
+.heatmap-cell.l1{background:var(--hm-l1, #c8e6c9)}
+.heatmap-cell.l2{background:var(--hm-l2, #81c784)}
+.heatmap-cell.l3{background:var(--hm-l3, #4caf50)}
+.heatmap-cell.l4{background:var(--hm-l4, #2e7d32)}
+.heatmap-legend{display:flex;align-items:center;gap:4px;font-size:0.65rem;color:var(--text-muted, #afafaf);margin-top:4px;justify-content:flex-end}
+.heatmap-legend span{width:11px;height:11px;border-radius:2px;display:inline-block}
+
+/* ========== STREAK ========== */
+.streak-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.streak-count{font-size:1.8rem;font-weight:700;color:var(--accent, #58cc02)}
+.streak-label{font-size:0.75rem;color:var(--text-muted, #afafaf)}
+.streak-dots{display:flex;gap:6px}
+.streak-dot{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.6rem;color:var(--text-muted, #afafaf);background:var(--bg-hover, #e8f5e9);border:1px solid var(--border, #e5e5e5);transition:all 0.2s}
+.streak-dot.checked{background:var(--accent, #58cc02);color:var(--btn-text-on-accent, #fff);border-color:var(--accent, #58cc02);font-weight:700}
+
+/* ========== ACHIEVEMENT BADGES ========== */
+.badges-wrap{margin:4px 0 6px}
+.badges-wrap .badges-title{font-size:0.78rem;color:var(--text-secondary, #6b6b6b);margin-bottom:6px;font-weight:600}
+.badges-row{display:flex;gap:10px;flex-wrap:wrap}
+.badge-item{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 10px;border-radius:var(--radius-sm, 8px);min-width:64px;background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);transition:all 0.2s}
+.badge-item.locked{opacity:0.4;filter:grayscale(100%)}
+.badge-item.unlocked{opacity:1;filter:none;border-color:var(--accent, #58cc02);box-shadow:0 0 12px var(--accent-glow, rgba(88,204,2,0.1))}
+.badge-icon{font-size:1.6rem}
+.badge-name{font-size:0.62rem;color:var(--text-secondary, #6b6b6b);text-align:center;line-height:1.2}
+
+/* ========== CARDS ========== */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:12px}
+.card{background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);padding:16px 18px;transition:all 0.2s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:12px;left:0;width:3px;height:0;background:var(--card-left-bar, #58cc02);border-radius:0 2px 2px 0;transition:height 0.25s ease;opacity:0}
+.card:hover::before{height:calc(100% - 24px);opacity:1}
+.card:hover{border-color:var(--border-light, #f0f0f0);box-shadow:var(--shadow, 0 2px 8px rgba(0,0,0,0.06))}
+.card.collapsed .card-flip,.card.collapsed .card-actions{display:none}
+.card-header{display:flex;align-items:center;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.card-cat{font-size:0.66rem;text-transform:uppercase;letter-spacing:0.5px;padding:2px 9px;border-radius:12px;font-weight:600}
+.cat-opening{background:rgba(66,165,245,0.15);color:#42a5f5}
+.cat-needs{background:rgba(171,71,188,0.15);color:#ab47bc}
+.cat-feature{background:rgba(38,166,154,0.15);color:#26a69a}
+.cat-comparison{background:rgba(239,83,80,0.15);color:#ef5350}
+.cat-price{background:rgba(255,183,77,0.15);color:#ffb74d}
+.cat-urgency{background:rgba(255,138,101,0.15);color:#ff8a65}
+.cat-objection{background:rgba(236,64,122,0.15);color:#ec407a}
+.cat-followup{background:rgba(100,181,246,0.15);color:#64b5f6}
+.card-stars{color:var(--warning);font-size:0.78rem;letter-spacing:1px;margin-left:auto}
+.card-toggle{cursor:pointer;user-select:none}
+
+/* ========== FLIP CARD ========== */
+.card-flip{perspective:800px;min-height:70px;margin:4px 0}
+.card-flip-inner{position:relative;transition:transform 0.55s cubic-bezier(0.4,0,0.2,1);transform-style:preserve-3d;min-height:70px}
+.card.flipped .card-flip-inner{transform:rotateY(180deg)}
+.card-front,.card-back{backface-visibility:hidden;-webkit-backface-visibility:hidden;width:100%;padding:8px 0}
+.card-front{position:relative}
+.card-back{position:absolute;top:0;left:0;transform:rotateY(180deg)}
+.flip-hint{font-size:0.65rem;color:var(--text-muted, #afafaf);cursor:pointer;background:none;border:1px dashed var(--border-light, #f0f0f0);padding:2px 8px;border-radius:4px;margin-top:6px;transition:all 0.2s}
+.flip-hint:hover{color:var(--accent, #58cc02);border-color:var(--accent, #58cc02)}
+.card-eng{font-size:1.02rem;line-height:1.55;color:var(--text-primary, #2b2b2b);margin-bottom:4px;font-weight:500;cursor:pointer}
+.card-chn{font-size:0.88rem;color:var(--text-secondary, #6b6b6b);margin-bottom:4px;line-height:1.5}
+.card-tip{font-size:0.7rem;color:var(--text-muted, #afafaf);font-style:italic}
+.card-actions{display:flex;gap:4px;margin-top:8px;flex-wrap:wrap;align-items:center}
+.card-actions .btn-xs{font-size:0.68rem}
+.btn-mastered{border-color:var(--success);color:var(--success)}
+.btn-mastered.active{background:var(--success);color:var(--btn-text-on-accent, #fff)}
+.btn-review{border-color:var(--warning);color:var(--warning)}
+.btn-review.active{background:var(--warning);color:var(--btn-text-on-accent, #fff)}
+.btn-fav{border-color:var(--danger);color:var(--danger)}
+.btn-fav.active{background:var(--danger);color:#fff}
+.btn-copy{border-color:var(--accent, #58cc02);color:var(--accent, #58cc02)}
+.btn-copy.copied{background:var(--success);color:#fff;border-color:var(--success)}
+.btn-flip{border-color:var(--accent2);color:var(--accent2)}
+.srs-btns{display:flex;gap:3px;margin-left:auto}
+.srs-btn{padding:2px 6px;font-size:0.6rem;border-radius:3px;cursor:pointer;border:1px solid var(--border-light, #f0f0f0);background:var(--bg-card, #ffffff);color:var(--text-muted, #afafaf);transition:all 0.2s;white-space:nowrap}
+.srs-btn:hover{border-color:var(--accent, #58cc02);color:var(--accent, #58cc02)}
+.srs-btn.active-srs{background:var(--accent-glow, rgba(88,204,2,0.1));border-color:var(--accent, #58cc02);color:var(--accent, #58cc02);font-weight:600}
+
+/* ========== DASHBOARD ========== */
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:6px}
+.dash-card{background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);padding:14px;text-align:center;transition:background 0.3s,border-color 0.3s}
+.dash-card .dash-value{font-size:1.8rem;font-weight:700;color:var(--accent, #58cc02)}
+.dash-card .dash-label{font-size:0.72rem;color:var(--text-muted, #afafaf);margin-top:3px}
+.dash-card .mini-bar{height:5px;background:var(--bg-hover, #e8f5e9);border-radius:3px;margin-top:6px;overflow:hidden}
+.dash-card .mini-bar-fill{height:100%;background:linear-gradient(90deg,var(--accent, #58cc02),var(--success));border-radius:3px}
+.cat-progress-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:7px}
+.cat-progress-item{display:flex;align-items:center;gap:8px;padding:7px 10px;background:var(--bg-card, #ffffff);border-radius:var(--radius-sm, 8px);border:1px solid var(--border, #e5e5e5);transition:background 0.3s,border-color 0.3s}
+.cat-progress-item .cp-name{flex:1;font-size:0.8rem}
+.cat-progress-item .cp-pct{font-size:0.75rem;color:var(--accent, #58cc02);font-weight:600}
+.cat-progress-item .cp-bar{width:70px;height:4px;background:var(--bg-hover, #e8f5e9);border-radius:2px;overflow:hidden}
+.cat-progress-item .cp-bar-fill{height:100%;background:var(--accent, #58cc02);border-radius:2px}
+.srs-due-section{margin-top:8px}
+.srs-due-section h4{margin-bottom:4px}
+.srs-due-item{display:flex;align-items:center;gap:8px;padding:8px 12px;background:rgba(255,152,0,0.08);border:1px solid var(--warning);border-radius:var(--radius-sm, 8px);margin-bottom:4px;font-size:0.82rem}
+
+/* ========== QUIZ ========== */
+.quiz-container{max-width:700px}
+.quiz-progress{display:flex;gap:4px;margin-bottom:16px}
+.quiz-dot{width:11px;height:11px;border-radius:50%;background:var(--bg-hover, #e8f5e9);transition:all 0.2s}
+.quiz-dot.correct{background:var(--success)}
+.quiz-dot.wrong{background:var(--danger)}
+.quiz-dot.current{background:var(--accent, #58cc02);box-shadow:0 0 8px var(--accent, #58cc02)}
+.quiz-question{font-size:1.15rem;padding:18px;background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);margin-bottom:14px;text-align:center;font-weight:600;transition:background 0.3s,border-color 0.3s}
+.quiz-options{display:flex;flex-direction:column;gap:8px}
+.quiz-option{padding:12px 16px;background:var(--bg-card, #ffffff);border:2px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);cursor:pointer;font-size:0.92rem;transition:all 0.2s;text-align:left}
+.quiz-option:hover{border-color:var(--accent, #58cc02);background:var(--bg-hover, #e8f5e9)}
+.quiz-option.correct{border-color:var(--success);background:rgba(102,187,106,0.1)}
+.quiz-option.wrong{border-color:var(--danger);background:rgba(239,83,80,0.1)}
+.quiz-option:disabled{pointer-events:none;opacity:0.7}
+.quiz-result{text-align:center;padding:24px}
+.quiz-result .score{font-size:2.8rem;font-weight:700;color:var(--accent, #58cc02)}
+
+/* ========== EMPTY STATE ========== */
+.empty-state{text-align:center;padding:36px;color:var(--text-muted, #afafaf)}
+.empty-state .icon{font-size:2.5rem;margin-bottom:10px}
+
+/* ========== BACK TO TOP ========== */
+.back-to-top{display:none;position:fixed;bottom:28px;right:28px;z-index:200;width:44px;height:44px;border-radius:50%;background:var(--accent, #58cc02);color:var(--btn-text-on-accent, #fff);border:none;font-size:1.2rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.3);transition:all 0.2s}
+.back-to-top:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(0,0,0,0.4)}
+.back-to-top.visible{display:flex;align-items:center;justify-content:center}
+
+/* ========== MOBILE TOGGLE ========== */
+.mobile-toggle{display:none;position:fixed;bottom:20px;left:20px;z-index:200;width:44px;height:44px;border-radius:50%;background:var(--accent, #58cc02);color:var(--btn-text-on-accent, #fff);border:none;font-size:1.3rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.3)}
+
+/* ========== HELP MODAL ========== */
+.help-modal{display:none;position:fixed;inset:0;z-index:500;background:rgba(0,0,0,0.6);align-items:center;justify-content:center}
+.help-modal.show{display:flex}
+.help-content{background:var(--bg-card, #ffffff);border:1px solid var(--border, #e5e5e5);border-radius:var(--radius, 16px);padding:24px 28px;max-width:480px;width:90%;box-shadow:var(--shadow, 0 2px 8px rgba(0,0,0,0.06));max-height:80vh;overflow-y:auto;transition:background 0.3s,border-color 0.3s}
+.help-content h3{margin-bottom:12px;color:var(--accent, #58cc02)}
+.help-content .kbd-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border, #e5e5e5);font-size:0.85rem}
+.help-content .kbd-key{display:inline-block;padding:2px 8px;background:var(--bg-hover, #e8f5e9);border:1px solid var(--border-light, #f0f0f0);border-radius:4px;font-family:monospace;font-size:0.78rem;color:var(--accent, #58cc02)}
+.help-close{margin-top:14px;text-align:right}
+
+/* ========== FOOTER ========== */
+.footer{background:var(--bg-sidebar, #f0f4f0);border-top:1px solid var(--border, #e5e5e5);padding:10px 20px;text-align:center;font-size:0.72rem;color:var(--text-muted, #afafaf);flex-shrink:0;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;transition:background 0.3s,border-color 0.3s}
+.footer span{color:var(--accent, #58cc02);font-weight:600}
+.footer .footer-divider{color:var(--border-light, #f0f0f0)}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg-primary, #ffffff)}
+::-webkit-scrollbar-thumb{background:var(--border-light, #f0f0f0);border-radius:3px}
+
+/* ========== TOAST ========== */
+.toast{position:fixed;top:20px;right:20px;background:var(--bg-card, #ffffff);border:1px solid var(--accent, #58cc02);color:var(--text-primary, #2b2b2b);padding:10px 18px;border-radius:var(--radius, 16px);z-index:400;font-size:0.82rem;animation:slideIn 0.3s ease;box-shadow:var(--shadow, 0 2px 8px rgba(0,0,0,0.06));transition:background 0.3s}
+@keyframes slideIn{from{transform:translateX(100%);opacity:0}to{transform:translateX(0);opacity:1}}
+
+/* ========== OVERLAY ========== */
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:140}
+.overlay.show{display:block}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:768px){
+.sidebar{position:fixed;left:-100%;top:56px;bottom:0;z-index:150;transition:left 0.3s ease;width:280px}
+.sidebar.open{left:0}
+.mobile-toggle{display:flex;align-items:center;justify-content:center}
+.card-grid{grid-template-columns:1fr}
+.content{padding:10px 12px}
+.filter-bar{gap:4px}
+.filter-chip{padding:4px 9px;font-size:0.7rem}
+.dashboard{grid-template-columns:repeat(2,1fr)}
+.header{padding:0 10px;gap:6px}
+.header-brand{font-size:0.95rem}
+.cat-progress-list{grid-template-columns:1fr}
+.search-wrap{max-width:140px}
+.search-wrap input{padding:6px 30px 6px 10px;font-size:0.78rem}
+.theme-btns{gap:4px}
+.theme-btn{width:24px;height:24px}
+.header-actions .btn-sm{padding:4px 7px;font-size:0.7rem}
+.breadcrumb{font-size:0.72rem}
+.footer{font-size:0.68rem;gap:8px}
+.back-to-top{bottom:80px;right:16px;width:38px;height:38px}
+.daily-quote .dq-en{font-size:1.1rem}
+.badges-row{gap:6px}
+.badge-item{min-width:52px;padding:6px 8px}
+.heatmap-cell{width:10px;height:10px}
+}
+@media(min-width:769px){
+.overlay.show{display:none}
+.sidebar{left:0!important}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-brand"><div class="dot"></div>Marvis 英语销售表达</div>
+  <div class="search-wrap">
+    <input type="text" id="search-input" placeholder="搜索例句(中/英文)..." oninput="onSearchInput()" onkeydown="if(event.key==='Escape'){clearSearch()}">
+    <button class="search-clear" id="search-clear" onclick="clearSearch()">&times;</button>
+  </div>
+  <div class="theme-btns" id="theme-btns">
+    <button class="theme-btn t-duolingo active" data-theme="duolingo" onclick="setTheme('duolingo')" title="Duolingo 活力绿"></button>
+    <button class="theme-btn t-quizlet" data-theme="quizlet" onclick="setTheme('quizlet')" title="Quizlet 学术紫"></button>
+    <button class="theme-btn t-anki" data-theme="anki" onclick="setTheme('anki')" title="Anki 极简灰"></button>
+    <button class="theme-btn t-notion" data-theme="notion" onclick="setTheme('notion')" title="Notion 暗黑"></button>
+    <button class="theme-btn t-memrise" data-theme="memrise" onclick="setTheme('memrise')" title="Memrise 太空蓝"></button>
+  </div>
+  <div class="header-actions">
+    <button class="btn btn-sm btn-accent" onclick="switchMode('learn')" id="btn-learn">学习</button>
+    <button class="btn btn-sm" onclick="switchMode('quiz')" id="btn-quiz">测验</button>
+    <button class="btn btn-sm" onclick="switchMode('dashboard')" id="btn-dash">仪表盘</button>
+    <button class="btn btn-sm" onclick="switchMode('favorites')" id="btn-favs">收藏</button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<button class="mobile-toggle" onclick="toggleSidebar()">&#9776;</button>
+<button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#9650;</button>
+
+<div class="main-layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-item home" data-cat="__home__" onclick="goHome()">&#127968; 首页概览</div>
+    <div class="sidebar-section">分类导航</div>
+    <div class="sidebar-item" data-cat="all" onclick="selectCategory('all', this)">全部例句 <span class="count" id="count-all">0/104</span></div>
+    <div class="sidebar-item" data-cat="Opening" onclick="selectCategory('Opening', this)">开场接待 <span class="count" id="count-Opening">0/13</span></div>
+    <div class="sidebar-item" data-cat="Needs Discovery" onclick="selectCategory('Needs Discovery', this)">需求挖掘 <span class="count" id="count-Needs Discovery">0/13</span></div>
+    <div class="sidebar-item" data-cat="Feature-Benefit" onclick="selectCategory('Feature-Benefit', this)">特性-利益介绍 <span class="count" id="count-Feature-Benefit">0/13</span></div>
+    <div class="sidebar-item" data-cat="Comparison" onclick="selectCategory('Comparison', this)">竞品对比 <span class="count" id="count-Comparison">0/13</span></div>
+    <div class="sidebar-item" data-cat="Price Talk" onclick="selectCategory('Price Talk', this)">价格沟通 <span class="count" id="count-Price Talk">0/13</span></div>
+    <div class="sidebar-item" data-cat="Urgency & Promotion" onclick="selectCategory('Urgency & Promotion', this)">紧迫感与促销 <span class="count" id="count-Urgency & Promotion">0/13</span></div>
+    <div class="sidebar-item" data-cat="Handling Rejection" onclick="selectCategory('Handling Rejection', this)">处理拒绝异议 <span class="count" id="count-Handling Rejection">0/13</span></div>
+    <div class="sidebar-item" data-cat="Follow-up" onclick="selectCategory('Follow-up', this)">售后跟进 <span class="count" id="count-Follow-up">0/13</span></div>
+    <div class="sidebar-section" style="margin-top:6px">户储专业扩展</div>
+    <div class="sidebar-item" data-cat="Tech Consultation" onclick="selectCategory('Tech Consultation', this)">技术咨询 <span class="count" id="count-Tech-Consultation">0/15</span></div>
+    <div class="sidebar-item" data-cat="Solar Systems" onclick="selectCategory('Solar Systems', this)">太阳能系统 <span class="count" id="count-Solar-Systems">0/15</span></div>
+    <div class="sidebar-item" data-cat="Energy Storage" onclick="selectCategory('Energy Storage', this)">储能方案 <span class="count" id="count-Energy-Storage">0/15</span></div>
+    <div class="sidebar-item" data-cat="Installation" onclick="selectCategory('Installation', this)">安装售后 <span class="count" id="count-Installation">0/15</span></div>
+    <div class="sidebar-section" style="margin-top:6px">学习概览</div>
+    <div class="sidebar-stats">
+      <div class="stat-label">总掌握率</div>
+      <div class="progress-ring-wrap" id="sidebar-ring"></div>
+      <div class="stat-review">待复习 <span id="stat-review">0</span></div>
+    </div>
+  </aside>
+
+  <main class="content" id="main-content"></main>
+</div>
+
+<footer class="footer">
+  Powered by <span>Marvis</span> <span class="footer-divider">|</span>
+  最后更新: 2026-07-14 <span class="footer-divider">|</span>
+  每日 02:00 自动扩充 <span class="footer-divider">|</span>
+  主题灵感: Duolingo &middot; Quizlet &middot; Anki &middot; Notion &middot; Memrise <span class="footer-divider">|</span>
+  快捷键: <span style="font-family:monospace;color:var(--accent);">?</span> 查看帮助
+</footer>
+
+<div class="help-modal" id="help-modal">
+  <div class="help-content">
+    <h3>键盘快捷键</h3>
+    <div class="kbd-row"><span>学习模式</span><span class="kbd-key">1</span></div>
+    <div class="kbd-row"><span>测验模式</span><span class="kbd-key">2</span></div>
+    <div class="kbd-row"><span>进度仪表盘</span><span class="kbd-key">3</span></div>
+    <div class="kbd-row"><span>收藏夹</span><span class="kbd-key">4</span></div>
+    <div class="kbd-row"><span>清除搜索 / 关闭</span><span class="kbd-key">Esc</span></div>
+    <div class="kbd-row"><span>朗读当前(学习模式)</span><span class="kbd-key">Space</span></div>
+    <div class="kbd-row"><span>显示/隐藏帮助</span><span class="kbd-key">?</span></div>
+    <div class="help-close"><button class="btn btn-accent btn-sm" onclick="toggleHelp()">关闭</button></div>
+  </div>
+</div>
+
+<div id="toast-container"></div>
+
+<script>
+
+// ==================== DATA ====================
+const sentences = [
+  // ===== Opening (13) =====
+  {id:1,en:"Good morning, welcome to our showroom. Is this your first time visiting us?",zh:"早上好，欢迎来到我们的展厅。这是您第一次来访吗？",cat:"Opening",stars:1,tip:"零售门店/展厅通用开场"},
+  {id:2,en:"Hi there, just browsing today, or are you looking for something specific?",zh:"您好，今天是随便看看，还是在找什么特定的产品？",cat:"Opening",stars:1,tip:"低压力开放式问候，给顾客空间"},
+  {id:3,en:"Welcome in! Let me know if you need a hand finding anything.",zh:"欢迎光临！需要帮您找什么东西的话随时叫我。",cat:"Opening",stars:1,tip:"友好自然的招呼方式"},
+  {id:4,en:"Feel free to look around. I'll be right here if you have any questions.",zh:"请随意看看。有任何问题我就在这边。",cat:"Opening",stars:1,tip:"适合害羞或犹豫的顾客"},
+  {id:5,en:"How can I assist you today?",zh:"今天有什么可以帮您的？",cat:"Opening",stars:1,tip:"标准商务问候"},
+  {id:6,en:"Thank you for stopping by. What brings you in today?",zh:"感谢光临。今天是什么风把您吹来了？",cat:"Opening",stars:2,tip:"建立rapport的友好问法"},
+  {id:7,en:"My name is Sarah, and I'll be your consultant today. Please let me know if I can be of any help.",zh:"我叫Sarah，今天由我为您服务。有任何需要请告诉我。",cat:"Opening",stars:2,tip:"正式自我介绍，适用B2B场景"},
+  {id:8,en:"I noticed you've been looking at our new collection. Would you like me to walk you through the key pieces?",zh:"我注意到您在看我们的新品系列，需要我为您介绍一下重点款式吗？",cat:"Opening",stars:2,tip:"主动观察，自然切入"},
+  {id:9,en:"Are you familiar with our brand, or would you like a quick overview?",zh:"您熟悉我们的品牌吗，还是需要我简单介绍一下？",cat:"Opening",stars:2,tip:"判断客户认知程度"},
+  {id:10,en:"Welcome back! It's great to see you again. How have you been?",zh:"欢迎回来！很高兴再次见到您。最近怎么样？",cat:"Opening",stars:2,tip:"认出回头客的话术"},
+  {id:11,en:"I'll be with you in just a moment. In the meantime, please help yourself to some coffee.",zh:"我马上就来为您服务，请先喝杯咖啡。",cat:"Opening",stars:1,tip:"忙碌时安抚等待客户"},
+  {id:12,en:"Do you have an appointment with one of our specialists today?",zh:"您今天跟我们哪位专员有预约吗？",cat:"Opening",stars:1,tip:"B2B或高端零售场景"},
+  {id:13,en:"Thanks so much for coming in on such short notice. We really appreciate it.",zh:"非常感谢您临时抽空过来，我们非常感激。",cat:"Opening",stars:2,tip:"临时约见时的礼貌表达"},
+
+  // ===== Needs Discovery (13) =====
+  {id:14,en:"What occasion are you shopping for?",zh:"您是为什么场合选购呢？",cat:"Needs Discovery",stars:1,tip:"服装/珠宝/礼品场景经典问法"},
+  {id:15,en:"What features are most important to you?",zh:"哪些功能对您来说最重要？",cat:"Needs Discovery",stars:1,tip:"电子产品/家电场景"},
+  {id:16,en:"Roughly what is your budget looking like today?",zh:"您今天的预算大概在什么范围？",cat:"Needs Discovery",stars:2,tip:"'roughly'软化预算问题的尖锐感"},
+  {id:17,en:"How are you currently handling this need in your business?",zh:"您目前在公司里是如何处理这个需求的？",cat:"Needs Discovery",stars:2,tip:"B2B场景挖掘痛点"},
+  {id:18,en:"What are the top three things you're looking for in a solution?",zh:"您在解决方案中最看重的三个方面是什么？",cat:"Needs Discovery",stars:2,tip:"结构化需求挖掘"},
+  {id:19,en:"Are you looking for something casual or more formal?",zh:"您是在找休闲款还是偏正式的？",cat:"Needs Discovery",stars:1,tip:"服装零售常用"},
+  {id:20,en:"Is this for yourself or is it a gift for someone?",zh:"这是买给自己的还是送人的？",cat:"Needs Discovery",stars:1,tip:"了解购买动机"},
+  {id:21,en:"What kind of timeline are we looking at for this decision?",zh:"这个决策的时间线大概是怎样的？",cat:"Needs Discovery",stars:2,tip:"B2B判断成交周期"},
+  {id:22,en:"Have you used a similar product before? What did you like or dislike about it?",zh:"您之前用过类似产品吗？喜欢或不喜欢哪些地方？",cat:"Needs Discovery",stars:2,tip:"了解过往经验，发现偏好"},
+  {id:23,en:"Is there a particular model or style you had in mind?",zh:"您心里有特别中意的型号或款式吗？",cat:"Needs Discovery",stars:1,tip:"确认客户倾向"},
+  {id:24,en:"Who else is involved in making this purchasing decision?",zh:"还有谁会参与这个采购决策？",cat:"Needs Discovery",stars:3,tip:"B2B关键问题，识别决策链"},
+  {id:25,en:"What would success look like for you with this purchase?",zh:"对您来说，这次采购怎样算成功？",cat:"Needs Discovery",stars:3,tip:"深度挖掘客户真实期望"},
+  {id:26,en:"On a scale of 1 to 10, how urgent is finding a solution to this problem?",zh:"从1到10，解决这个问题对您来说有多紧迫？",cat:"Needs Discovery",stars:2,tip:"量化紧迫程度"},
+
+  // ===== Feature-Benefit (13) =====
+  {id:27,en:"This product is known for its durability and high performance.",zh:"这款产品以耐用性和高性能著称。",cat:"Feature-Benefit",stars:1,tip:"经典特性介绍开场"},
+  {id:28,en:"The unique feature of this model is its energy efficiency — it'll save you about 30% on your electricity bill.",zh:"这款的独特之处在于其节能性——能帮您节省约30%的电费。",cat:"Feature-Benefit",stars:2,tip:"特性+利益绑定，用数据说话"},
+  {id:29,en:"It's currently our best-seller, and for good reason — customers love the balance of price and quality.",zh:"这是我们目前的畅销款，原因也很充分——顾客喜欢它的性价比。",cat:"Feature-Benefit",stars:1,tip:"用社会证明增强说服力"},
+  {id:30,en:"This fabric is wrinkle-resistant, so you'll look sharp all day without needing to iron.",zh:"这种面料抗皱，您一整天都不用熨烫也能保持笔挺。",cat:"Feature-Benefit",stars:1,tip:"特性+具体利益"},
+  {id:31,en:"Unlike standard models, this one comes with a 5-year warranty — that's how confident we are in the quality.",zh:"不同于标准型号，这款附带5年质保——我们对品质就是这么有信心。",cat:"Feature-Benefit",stars:2,tip:"差异化+信任建立"},
+  {id:32,en:"The processing speed on this unit is three times faster than the previous generation.",zh:"这台设备的处理速度比上一代快了三倍。",cat:"Feature-Benefit",stars:1,tip:"量化性能提升"},
+  {id:33,en:"What this really means for you is less downtime and more productivity.",zh:"这对您来说意味着更少的停机时间和更高的生产力。",cat:"Feature-Benefit",stars:2,tip:"把特性翻译成客户利益"},
+  {id:34,en:"It's designed with the user in mind — every button and menu is exactly where you'd expect it to be.",zh:"它的设计完全以用户为中心——每个按钮和菜单都在您期望的位置。",cat:"Feature-Benefit",stars:1,tip:"强调用户体验"},
+  {id:35,en:"This material is not only lightweight but also incredibly strong — it can withstand up to 200 pounds of pressure.",zh:"这种材料不仅轻便而且极其坚固——能承受高达200磅的压力。",cat:"Feature-Benefit",stars:2,tip:"多特性并列+量化数据"},
+  {id:36,en:"I highly recommend this one. It has great reviews from customers with needs similar to yours.",zh:"我强烈推荐这款，和您需求相似的客户都给了很好的评价。",cat:"Feature-Benefit",stars:2,tip:"个性化推荐+社会证明"},
+  {id:37,en:"The key differentiator here is the noise reduction technology — it's virtually silent during operation.",zh:"这里的核心差异化在于降噪技术——运行时几乎无声。",cat:"Feature-Benefit",stars:2,tip:"突出差异化优势"},
+  {id:38,en:"Think of it as an investment that pays for itself within the first year through the savings it generates.",zh:"把它看作一项投资——通过它带来的节省，第一年就能回本。",cat:"Feature-Benefit",stars:3,tip:"将价格转化为投资回报"},
+  {id:39,en:"Let me show you a quick demo so you can see how intuitive the interface really is.",zh:"让我给您快速演示一下，您就能看到界面有多直观。",cat:"Feature-Benefit",stars:2,tip:"用演示替代描述"},
+
+  // ===== Comparison (13) =====
+  {id:40,en:"Let me show you how this compares to similar products in the market.",zh:"让我帮您看看这款和市面上类似产品相比如何。",cat:"Comparison",stars:1,tip:"主动引导对比"},
+  {id:41,en:"While Brand X focuses on affordability, we focus on longevity — our product typically outlasts theirs by 2-3 years.",zh:"X品牌主打价格实惠，而我们专注于经久耐用——我们的产品通常比他们的多用2-3年。",cat:"Comparison",stars:2,tip:"差异化定位，不贬低竞品"},
+  {id:42,en:"Many of our current clients used our competitor before switching. They found that while the competitor is good at A, we excel at B.",zh:"我们的很多客户之前用竞品后来转过来的。他们发现竞品在A方面不错，但我们在B方面更出色。",cat:"Comparison",stars:3,tip:"借客户之口做对比"},
+  {id:43,en:"If you compare the total cost of ownership over 5 years, our solution actually comes out significantly lower.",zh:"如果您比较5年的总拥有成本，我们的方案实际上要低得多。",cat:"Comparison",stars:3,tip:"用TCO概念做理性对比"},
+  {id:44,en:"The main difference is in the after-sales support. We offer 24/7 dedicated support, while most competitors only provide business-hours coverage.",zh:"主要区别在售后服务。我们提供24/7专属支持，而大多数竞品只提供工作时间服务。",cat:"Comparison",stars:2,tip:"对比售后维度"},
+  {id:45,en:"I'm not here to badmouth the competition. I'd rather let the specification sheet speak for itself.",zh:"我不是来贬低竞品的。我更愿意让规格参数来说话。",cat:"Comparison",stars:2,tip:"高情商不踩竞品"},
+  {id:46,en:"In head-to-head tests, our model consistently scores higher on reliability metrics.",zh:"在对比测试中，我们的型号在可靠性指标上始终得分更高。",cat:"Comparison",stars:2,tip:"客观数据对比"},
+  {id:47,en:"You mentioned you value customer service — that's actually where we shine compared to others in the industry.",zh:"您提到看重客户服务——这恰好是我们相比业内其他公司最亮眼的地方。",cat:"Comparison",stars:2,tip:"抓住客户关注点做对比"},
+  {id:48,en:"The upfront cost is slightly higher, but when you factor in maintenance and replacement costs, the math changes dramatically.",zh:"前期成本略高，但把维护和更换成本算进去，数字就大不相同了。",cat:"Comparison",stars:3,tip:"全生命周期成本对比"},
+  {id:49,en:"Here's a side-by-side comparison chart. I'll let you draw your own conclusions.",zh:"这是一份并排对比图表，我让您自己得出结论。",cat:"Comparison",stars:2,tip:"提供客观对比数据，尊重客户判断"},
+  {id:50,en:"The competitor's product is decent for basic needs, but if you're looking for enterprise-grade reliability, ours is the way to go.",zh:"竞品的产品满足基本需求还行，但如果您需要企业级的可靠性，我们的才是正解。",cat:"Comparison",stars:2,tip:"场景化对比"},
+  {id:51,en:"We're not the cheapest option, and we don't try to be. We compete on value, not price.",zh:"我们不是最便宜的选择，我们也不追求最便宜。我们竞争的是价值，不是价格。",cat:"Comparison",stars:3,tip:"自信的价值定位"},
+  {id:52,en:"Would you like me to email you a detailed comparison document you can review at your convenience?",zh:"需要我给您邮件发一份详细的对比文档，您方便的时候看吗？",cat:"Comparison",stars:2,tip:"提供后续资料"},
+
+  // ===== Price Talk (13) =====
+  {id:53,en:"This is the best price we can offer for this model.",zh:"这是我们能给这款的最优惠价格了。",cat:"Price Talk",stars:1,tip:"直截了当的底价表达"},
+  {id:54,en:"If you order now, we can offer a special introductory discount of 15%.",zh:"如果您现在下单，我们可以提供15%的新客特别折扣。",cat:"Price Talk",stars:2,tip:"限时折扣激励下单"},
+  {id:55,en:"Would you be interested in our bundle deal? It saves you about $50 compared to buying separately.",zh:"您对我们的捆绑套餐感兴趣吗？相比单独购买能省大约50美元。",cat:"Price Talk",stars:2,tip:"捆绑销售提升客单价"},
+  {id:56,en:"We do offer a flexible payment plan if that helps make it more manageable.",zh:"我们确实提供灵活的分期付款方案，如果这样更好接受的话。",cat:"Price Talk",stars:2,tip:"降低购买门槛"},
+  {id:57,en:"I understand it's an investment, but consider the quality you're getting.",zh:"我理解这是一笔投资，但请考虑您获得的品质。",cat:"Price Talk",stars:2,tip:"将价格重新框定为投资"},
+  {id:58,en:"For just $10 more, you can upgrade to the premium version. It's usually worth it.",zh:"只需多加10美元就能升级到高级版，通常很值得。",cat:"Price Talk",stars:1,tip:"轻量级升级推销"},
+  {id:59,en:"Let me break down the pricing for you so you can see exactly what's included.",zh:"让我帮您分解一下价格构成，这样您能清楚看到包含哪些内容。",cat:"Price Talk",stars:2,tip:"透明化报价"},
+  {id:60,en:"We're running a promotion this month that brings this within your budget range.",zh:"这个月我们正好有个促销活动，能让这款进入您的预算范围。",cat:"Price Talk",stars:2,tip:"主动帮客户匹配预算"},
+  {id:61,en:"The price reflects not just the product, but a full year of premium support and free updates.",zh:"这个价格不仅包含产品本身，还包括一整年的高级支持和免费更新。",cat:"Price Talk",stars:2,tip:"扩展价格内涵"},
+  {id:62,en:"If budget is a primary concern, let me show you our value line that still delivers excellent quality.",zh:"如果预算是首要考虑，让我给您看看我们的价值系列，质量依然出色。",cat:"Price Talk",stars:2,tip:"尊重预算并提供替代方案"},
+  {id:63,en:"Would you like me to run the numbers so you can see the ROI over the next 12 months?",zh:"需要我帮您算一下未来12个月的投资回报率吗？",cat:"Price Talk",stars:3,tip:"用ROI证明价格合理性"},
+  {id:64,en:"I know it's a bit out of your initial budget, but let's see if we can find a configuration that works for you.",zh:"我知道这超出了您的初步预算，我们看看能否找到适合您的配置。",cat:"Price Talk",stars:2,tip:"体谅客户并寻找解决方案"},
+  {id:65,en:"Compared to the cost of not solving this problem, the price is actually quite reasonable.",zh:"相比不解决这个问题的代价，这个价格其实相当合理。",cat:"Price Talk",stars:3,tip:"引导客户看到不行动的代价"},
+
+  // ===== Urgency & Promotion (13) =====
+  {id:66,en:"This offer is valid only until the end of the week, so I'd recommend locking it in sooner rather than later.",zh:"这个优惠只到本周末有效，所以我建议尽早锁定。",cat:"Urgency & Promotion",stars:1,tip:"温和的紧迫感营造"},
+  {id:67,en:"We have a promotion running until the end of the month that saves you 10%. Shall I reserve that spot for you?",zh:"我们有个到月底的促销活动能省10%，需要我帮您锁定名额吗？",cat:"Urgency & Promotion",stars:2,tip:"促销+预留名额策略"},
+  {id:68,en:"I should mention that we only have three units left in this color. Once they're gone, the next shipment won't arrive until next quarter.",zh:"我要提一下这个颜色只剩三件了，一旦卖完下一批要等下个季度才到。",cat:"Urgency & Promotion",stars:2,tip:"真实库存紧迫感"},
+  {id:69,en:"This is our seasonal clearance — prices won't be this low again until next year.",zh:"这是我们的季末清仓——价格要等明年才会再这么低了。",cat:"Urgency & Promotion",stars:1,tip:"季节性促销话术"},
+  {id:70,en:"As a first-time customer, you qualify for our VIP welcome package, which includes free shipping and an extended warranty.",zh:"作为首次购买客户，您有资格获得我们的VIP欢迎礼包，包含免运费和延长质保。",cat:"Urgency & Promotion",stars:2,tip:"首次购买专属福利"},
+  {id:71,en:"The pre-order window closes this Friday. After that, the price goes back up to the standard rate.",zh:"预售窗口本周五关闭，之后价格恢复标准价。",cat:"Urgency & Promotion",stars:2,tip:"预售截止紧迫感"},
+  {id:72,en:"If we can get the paperwork processed by Friday, you'll lock in the current promotional rate.",zh:"如果我们能在周五前完成文书流程，您就能锁定当前的促销价。",cat:"Urgency & Promotion",stars:2,tip:"流程节点+价格锁定"},
+  {id:73,en:"Today is actually the last day of our buy-one-get-one-half-off event.",zh:"今天其实是我们买一第二件半价活动的最后一天。",cat:"Urgency & Promotion",stars:1,tip:"最后一天紧迫感"},
+  {id:74,en:"I can hold this price for you for 48 hours if you need time to decide, but after that it goes back to retail.",zh:"如果您需要时间决定，我可以帮您保留这个价格48小时，之后恢复原价。",cat:"Urgency & Promotion",stars:2,tip:"限时保留策略"},
+  {id:75,en:"We rarely discount this line, so when we do, it's worth taking advantage of.",zh:"这条产品线我们很少打折，所以一旦有优惠值得把握。",cat:"Urgency & Promotion",stars:2,tip:"稀缺性+价值感"},
+  {id:76,en:"This is a limited-edition release — once it sells out, we won't be restocking.",zh:"这是限量发售——一旦售罄不会再补货。",cat:"Urgency & Promotion",stars:2,tip:"限量版稀缺性"},
+  {id:77,en:"Would you like to sign up for our rewards card? You'd save 10% on today's purchase.",zh:"需要注册我们的会员卡吗？今天的消费可以省10%。",cat:"Urgency & Promotion",stars:1,tip:"会员卡即时优惠"},
+  {id:78,en:"Let me check if we still have any of the launch-day bonuses available for you.",zh:"让我查一下我们是否还有首发日赠品可以给您。",cat:"Urgency & Promotion",stars:2,tip:"制造期待感"},
+
+  // ===== Handling Rejection (13) =====
+  {id:79,en:"I understand your concern, but this price reflects the premium quality you're getting.",zh:"我理解您的顾虑，但这个价格反映了您获得的高端品质。",cat:"Handling Rejection",stars:1,tip:"价格异议标准回应"},
+  {id:80,en:"I completely understand. Budget is a major concern. However, let's look at the return on investment.",zh:"我完全理解，预算确实很重要。不过让我们看看投资回报。",cat:"Handling Rejection",stars:2,tip:"先共情再引导"},
+  {id:81,en:"That's a fair point. What specifically about the price concerns you?",zh:"说得很有道理，价格方面具体是哪里让您觉得有顾虑？",cat:"Handling Rejection",stars:2,tip:"挖掘异议背后的真实原因"},
+  {id:82,en:"I hear you. But can I ask — what is it costing you not to fix this problem right now?",zh:"我理解。但我可以问一下——现在不解决这个问题，代价有多大？",cat:"Handling Rejection",stars:3,tip:"不行动的代价"},
+  {id:83,en:"Of course. I want you to be 100% comfortable. Usually when people say they need to think about it, it's about the price or the implementation. Is it one of those?",zh:"当然，我希望您百分之百放心。通常人们说需要考虑时，要么是价格要么是实施流程，是其中之一吗？",cat:"Handling Rejection",stars:3,tip:"诊断拖延异议"},
+  {id:84,en:"I respect that. If anything changes, my door is always open.",zh:"我尊重您的决定。如果情况有变化，我随时欢迎。",cat:"Handling Rejection",stars:1,tip:"优雅接受拒绝"},
+  {id:85,en:"It is a little pricier, but it lasts much longer than the cheaper alternatives. Over time, it's actually more economical.",zh:"确实贵一些，但它比便宜替代品耐用得多。长远来看其实更划算。",cat:"Handling Rejection",stars:2,tip:"价值胜过价格"},
+  {id:86,en:"I appreciate your honesty. Would it help if I showed you some customers who had the same initial concern and how it worked out for them?",zh:"感谢您的坦诚。如果我给您看一些最初有同样顾虑的客户最终结果如何，会有帮助吗？",cat:"Handling Rejection",stars:3,tip:"用案例化解顾虑"},
+  {id:87,en:"I see where you're coming from. Let me show you how this compares to what you're currently using.",zh:"我明白您的出发点。让我展示一下这和您目前使用的相比如何。",cat:"Handling Rejection",stars:2,tip:"对比化解疑虑"},
+  {id:88,en:"No problem at all. I'd rather you take the time to make the right decision than rush into something you're not sure about.",zh:"完全没问题。我宁愿您花时间做正确的决定，而不是仓促决定。",cat:"Handling Rejection",stars:2,tip:"反其道行之，缓解压力"},
+  {id:89,en:"Would you like to take a sample home and try it for a few days? No obligation whatsoever.",zh:"您想带一个样品回家试用几天吗？完全没有任何义务。",cat:"Handling Rejection",stars:2,tip:"降低决策门槛"},
+  {id:90,en:"I understand you're not ready to commit today. What would need to happen for you to feel confident moving forward?",zh:"我理解您今天还没准备好。什么条件能让您有信心推进呢？",cat:"Handling Rejection",stars:3,tip:"找出成交条件"},
+  {id:91,en:"Thank you for your time. Do you mind if I check back in with you next quarter?",zh:"感谢您的时间。介意我下个季度再联系您吗？",cat:"Handling Rejection",stars:1,tip:"被拒后保持联系"},
+
+  // ===== Follow-up (13) =====
+  {id:92,en:"Here's my card — feel free to contact me anytime if you have questions.",zh:"这是我的名片——有任何问题随时联系我。",cat:"Follow-up",stars:1,tip:"成交后留下联系方式"},
+  {id:93,en:"I'll email you the invoice and tracking details shortly.",zh:"我稍后会把发票和物流跟踪信息邮件发给您。",cat:"Follow-up",stars:1,tip:"标准售后跟进"},
+  {id:94,en:"Thank you for choosing us! We truly appreciate your business.",zh:"感谢您选择我们！我们真心感激您的惠顾。",cat:"Follow-up",stars:1,tip:"成交感谢"},
+  {id:95,en:"I'm writing to see how everything is going with your new equipment. Any questions so far?",zh:"我来信了解一下新设备用得怎么样，目前为止有什么问题吗？",cat:"Follow-up",stars:2,tip:"售后回访邮件"},
+  {id:96,en:"Now that you've had some time to use the product, I'd love to hear your honest feedback.",zh:"您使用产品有段时间了，我很想听听您的真实反馈。",cat:"Follow-up",stars:2,tip:"收集用户反馈"},
+  {id:97,en:"If you encounter any issues, please do not hesitate to reach out. We're here to help.",zh:"如果遇到任何问题，请随时联系我们。我们随时为您服务。",cat:"Follow-up",stars:1,tip:"售后支持承诺"},
+  {id:98,en:"I wanted to check in and make sure you're getting the most out of your investment.",zh:"我来跟进一下，确保您充分享受到这笔投资的价值。",cat:"Follow-up",stars:2,tip:"主动关心客户使用情况"},
+  {id:99,en:"Since you've been successfully using Feature A, I thought you might be interested in Feature B as well.",zh:"既然您已经成功在使用功能A了，我想您可能对功能B也会感兴趣。",cat:"Follow-up",stars:2,tip:"基于使用情况的追加销售"},
+  {id:100,en:"We value your opinion. Could you share your feedback on your recent experience with us?",zh:"我们重视您的意见，能否分享您最近和我们合作的体验反馈？",cat:"Follow-up",stars:2,tip:"请求客户评价"},
+  {id:101,en:"As a valued customer, I wanted to offer you a renewal discount before the price adjusts next month.",zh:"作为我们的尊贵客户，我想在价格下月调整之前给您一个续费折扣。",cat:"Follow-up",stars:3,tip:"续费优惠"},
+  {id:102,en:"I'm writing to sincerely apologize for the delay. We're working on getting this resolved as quickly as possible.",zh:"我来信诚挚地为延误道歉，我们正在尽快解决这个问题。",cat:"Follow-up",stars:2,tip:"售后问题道歉"},
+  {id:103,en:"The issue has been escalated to our technical team, and I will update you as soon as I have more information.",zh:"该问题已升级至我们的技术团队，一有进展我第一时间通知您。",cat:"Follow-up",stars:2,tip:"问题处理进度更新"},
+  {id:104,en:"We would love to feature your success story. Are you interested in participating in a short case study?",zh:"我们很想展示您的成功案例，您有兴趣参与一个简短的案例研究吗？",cat:"Follow-up",stars:3,tip:"邀请客户参与案例研究"},
+
+  // ===== Tech Consultation (新增15条) =====
+  {id:105,en:"Our battery system uses lithium iron phosphate cells — they're safer and last longer than traditional lithium-ion.",zh:"我们的电池系统采用磷酸铁锂电池——比传统锂离子电池更安全、寿命更长。",cat:"Tech Consultation",stars:2,tip:"解释电池化学类型，建立安全信任"},
+  {id:106,en:"The inverter converts DC power from the panels and battery into AC power for your home appliances.",zh:"逆变器将面板和电池的直流电转换为家用电器的交流电。",cat:"Tech Consultation",stars:2,tip:"基础技术术语解释"},
+  {id:107,en:"With a 10kWh capacity, this system can power essential loads for about 8-12 hours during a blackout.",zh:"10度电容量，这套系统在停电期间可以为基本负载供电约8-12小时。",cat:"Tech Consultation",stars:2,tip:"容量与实际使用时长挂钩"},
+  {id:108,en:"It's fully expandable — you can add more battery modules as your energy needs grow.",zh:"完全可扩展——随着能源需求增长，您可以添加更多电池模块。",cat:"Tech Consultation",stars:2,tip:"强调可扩展性"},
+  {id:109,en:"The system comes with a smart monitoring app so you can track your energy production and consumption in real time.",zh:"系统配备智能监控应用，您可以实时追踪能源生产和消耗。",cat:"Tech Consultation",stars:2,tip:"智能监控功能"},
+  {id:110,en:"It has an IP65 rating, meaning it's fully protected against dust and water jets — suitable for outdoor installation.",zh:"它达到IP65防护等级，完全防尘且防喷水——适合户外安装。",cat:"Tech Consultation",stars:3,tip:"防护等级说明"},
+  {id:111,en:"The round-trip efficiency is above 90%, which means very little energy is lost during charge and discharge cycles.",zh:"循环效率超过90%，意味着充放电过程中能量损失很小。",cat:"Tech Consultation",stars:3,tip:"效率指标解释"},
+  {id:112,en:"It supports both grid-tied and off-grid modes, giving you maximum flexibility depending on your situation.",zh:"支持并网和离网两种模式，根据您的情况提供最大灵活性。",cat:"Tech Consultation",stars:2,tip:"工作模式灵活性"},
+  {id:113,en:"The built-in generator backup can automatically kick in within 10 seconds if the grid goes down for an extended period.",zh:"内置发电机备用功能可在电网长时间中断后10秒内自动启动。",cat:"Tech Consultation",stars:3,tip:"发电机自动切换功能"},
+  {id:114,en:"Yes, it's compatible with most major solar panel brands — we'll size it to match your existing setup.",zh:"是的，它与大多数主流太阳能面板品牌兼容——我们会根据您现有配置进行匹配 sizing。",cat:"Tech Consultation",stars:2,tip:"兼容性问题回应"},
+  {id:115,en:"The system includes surge protection and reverse polarity protection to keep your equipment safe.",zh:"系统包含浪涌保护和反极性保护，确保设备安全。",cat:"Tech Consultation",stars:2,tip:"安全保护功能"},
+  {id:116,en:"You can set up time-of-use optimization to automatically charge from the grid when electricity is cheapest.",zh:"您可以设置用电时段优化，自动在电价最低时从电网充电。",cat:"Tech Consultation",stars:3,tip:"智能用电优化"},
+  {id:117,en:"The display panel shows real-time data — solar input, battery level, home load, and export power.",zh:"显示屏显示实时数据——太阳能输入、电池电量、家庭负载和输出功率。",cat:"Tech Consultation",stars:2,tip:"显示功能说明"},
+  {id:118,en:"It uses a hybrid inverter, so you get the best of both worlds — solar and battery in one compact unit.",zh:"它使用混合逆变器，两全其美——太阳能和电池集成在一个紧凑单元中。",cat:"Tech Consultation",stars:2,tip:"混合逆变器优势"},
+  {id:119,en:"The warranty covers the battery capacity retention — we guarantee at least 70% capacity after 6,000 cycles.",zh:"保修涵盖电池容量保持率——我们保证6000次循环后至少70%容量。",cat:"Tech Consultation",stars:3,tip:"容量保修承诺"},
+
+  // ===== Solar Systems (新增15条) =====
+  {id:120,en:"For a typical household in Accra, a 5kW solar system with battery storage can cover almost all daily energy needs.",zh:"对于阿克拉的典型家庭，一套5千瓦太阳能系统加电池存储可以满足几乎所有日常能源需求。",cat:"Solar Systems",stars:2,tip:"结合加纳本地场景举例"},
+  {id:121,en:"Our monocrystalline panels have an efficiency rating of 22%, which means more power per square meter of roof space.",zh:"我们的单晶硅面板效率等级为22%，意味着每平方米屋顶面积产生更多电力。",cat:"Solar Systems",stars:2,tip:"面板效率数据"},
+  {id:122,en:"Even on cloudy days, the system will still generate about 20-25% of its rated output thanks to diffuse sunlight.",zh:"即使在阴天，得益于漫射阳光，系统仍能产生约20-25%的额定输出。",cat:"Solar Systems",stars:2,tip:"阴天发电能力"},
+  {id:123,en:"The system is designed to handle Ghana's peak sun hours — on average 5.5 hours of full sunlight per day.",zh:"系统设计适应加纳的峰值日照时数——平均每天5.5小时满光照。",cat:"Solar Systems",stars:3,tip:"本地化设计参数"},
+  {id:124,en:"We offer both rooftop and ground-mount installations depending on your available space and shading conditions.",zh:"根据您的可用空间和遮荫条件，我们提供屋顶和地面两种安装方式。",cat:"Solar Systems",stars:2,tip:"安装方式选择"},
+  {id:125,en:"The panels come with a 25-year performance warranty — they'll still produce at least 80% of original capacity after 25 years.",zh:"面板附带25年性能保修——25年后仍能产生至少80%的原始容量。",cat:"Solar Systems",stars:2,tip:"面板长期保修"},
+  {id:126,en:"Our micro-inverter design means if one panel is shaded, the rest of the system keeps performing at full capacity.",zh:"我们的微型逆变器设计意味着如果一个面板被遮挡，系统的其余部分仍保持满容量运行。",cat:"Solar Systems",stars:3,tip:"微逆 vs 集中式逆变器优势"},
+  {id:127,en:"The system includes a lightning arrestor, which is essential in our region during the rainy season.",zh:"系统包含避雷器，在雨季对我们所在地区非常重要。",cat:"Solar Systems",stars:3,tip:"本地化安全配置"},
+  {id:128,en:"You'll see a payback period of roughly 3-4 years based on current electricity tariffs in Ghana.",zh:"基于加纳当前的电价，您将看到大约3-4年的投资回收期。",cat:"Solar Systems",stars:3,tip:"投资回收期计算"},
+  {id:129,en:"The mounting structure is made of marine-grade aluminum — it's corrosion-resistant and built for coastal environments.",zh:"支架结构采用船用级铝材——耐腐蚀，专为沿海环境建造。",cat:"Solar Systems",stars:2,tip:"加纳沿海地区适用性"},
+  {id:130,en:"We can size the system to match your monthly kWh consumption — just share your last electricity bill.",zh:"我们可以根据您每月的千瓦时消耗来 sizing 系统——只需分享您最近的电费单。",cat:"Solar Systems",stars:2,tip:"定制化 sizing 方法"},
+  {id:131,en:"The system is net-metering ready — any excess power you generate can be fed back to the grid.",zh:"系统支持净计量——您产生的多余电力可以回馈电网。",cat:"Solar Systems",stars:2,tip:"净计量功能"},
+  {id:132,en:"Our panels are PID-resistant, which prevents power degradation caused by potential-induced degradation over time.",zh:"我们的面板具有PID抗性，防止随时间推移由电位诱导衰减引起的功率下降。",cat:"Solar Systems",stars:3,tip:"专业技术优势"},
+  {id:133,en:"The system controller automatically balances solar input, battery charging, and home load distribution.",zh:"系统控制器自动平衡太阳能输入、电池充电和家庭负载分配。",cat:"Solar Systems",stars:2,tip:"智能能量管理"},
+  {id:134,en:"With proper maintenance, the system will serve your family reliably for 25 years or more.",zh:"适当维护的话，这套系统将为您的家庭可靠服务25年以上。",cat:"Solar Systems",stars:1,tip:"长期可靠性承诺"},
+
+  // ===== Energy Storage (新增15条) =====
+  {id:135,en:"This wall-mounted battery is compact — it's about the size of a large suitcase and can be installed indoors or outdoors.",zh:"这款壁挂式电池很紧凑——大约一个大号手提箱的大小，可以安装在室内或室外。",cat:"Energy Storage",stars:1,tip:"尺寸类比帮助理解"},
+  {id:136,en:"The battery has a depth of discharge of 90%, meaning you can use 90% of its rated capacity without damage.",zh:"电池的放电深度为90%，意味着您可以使用其额定容量的90%而不造成损坏。",cat:"Energy Storage",stars:2,tip:"DOD深度放电解释"},
+  {id:137,en:"During a power outage, the system switches to backup mode in under 10 milliseconds — your fridge won't even pause.",zh:"停电时，系统在10毫秒内切换到备用模式——您的冰箱甚至不会暂停。",cat:"Energy Storage",stars:2,tip:"切换速度优势"},
+  {id:138,en:"You can schedule the battery to charge from solar during the day and discharge during peak tariff hours.",zh:"您可以安排电池白天从太阳能充电，在高峰电价时段放电。",cat:"Energy Storage",stars:2,tip:"定时充放策略"},
+  {id:139,en:"The battery management system (BMS) protects against overcharge, over-discharge, and temperature extremes.",zh:"电池管理系统(BMS)防止过充、过放和极端温度。",cat:"Energy Storage",stars:2,tip:"BMS安全保护"},
+  {id:140,en:"Lithium iron phosphate batteries can last 6,000 cycles — that's roughly 15 years of daily use.",zh:"磷酸铁锂电池可以使用6000次循环——相当于大约15天的日常使用。",cat:"Energy Storage",stars:2,tip:"循环寿命换算成年"},
+  {id:141,en:"The system can be expanded up to 50kWh by connecting multiple battery cabinets in parallel.",zh:"通过将多个电池柜并联连接，系统可扩容至50度电。",cat:"Energy Storage",stars:3,tip:"大规模扩容方案"},
+  {id:142,en:"It has a silent operation design — no fan noise, which is perfect for residential areas.",zh:"它采用静音设计——没有风扇噪音，非常适合居民区。",cat:"Energy Storage",stars:1,tip:"静音优势"},
+  {id:143,en:"The battery maintains its performance even in temperatures up to 50°C, which is ideal for Ghana's climate.",zh:"即使在高达50摄氏度的温度下，电池也能保持性能，非常适合加纳的气候。",cat:"Energy Storage",stars:3,tip:"高温适应性"},
+  {id:144,en:"You can monitor the state of charge, health, and remaining runtime from your phone.",zh:"您可以通过手机监控充电状态、健康状态和剩余运行时间。",cat:"Energy Storage",stars:1,tip:"远程监控便利性"},
+  {id:145,en:"The system supports load prioritization — you can choose which appliances get power first during a blackout.",zh:"系统支持负载优先级——您可以选择在停电时哪些电器优先获得电力。",cat:"Energy Storage",stars:2,tip:"负载优先级管理"},
+  {id:146,en:"Unlike lead-acid batteries, our lithium system requires zero maintenance and doesn't need to be replaced for years.",zh:"与铅酸电池不同，我们的锂电池系统无需维护，多年不需要更换。",cat:"Energy Storage",stars:2,tip:"锂电池vs铅酸对比"},
+  {id:147,en:"The battery can be charged from multiple sources — solar panels, the grid, or a diesel generator.",zh:"电池可以从多个来源充电——太阳能面板、电网或柴油发电机。",cat:"Energy Storage",stars:2,tip:"多源充电灵活性"},
+  {id:148,en:"We offer a lease-to-own plan — you can pay in monthly installments over 24 months with zero interest.",zh:"我们提供租赁购买方案——您可以在24个月内分期支付，零利息。",cat:"Energy Storage",stars:3,tip:"加纳本地金融方案"},
+  {id:149,en:"The system's energy density is among the highest in its class, giving you more storage in less space.",zh:"该系统能量密度在同级别中名列前茅，以更小空间提供更多存储。",cat:"Energy Storage",stars:2,tip:"能量密度优势"},
+
+  // ===== Installation (新增15条) =====
+  {id:150,en:"Installation typically takes one to two days for a standard residential system. Our certified technicians handle everything.",zh:"标准住宅系统的安装通常需要一到两天。我们的认证技师处理一切。",cat:"Installation",stars:1,tip:"安装周期说明"},
+  {id:151,en:"We provide a complete turnkey solution — from site survey to installation to commissioning.",zh:"我们提供完整的交钥匙方案——从现场勘测到安装到调试。",cat:"Installation",stars:2,tip:"交钥匙服务"},
+  {id:152,en:"Before installation, our engineer will visit your site to assess the roof condition and optimal panel placement.",zh:"安装前，我们的工程师会到现场评估屋顶状况和最佳面板布置位置。",cat:"Installation",stars:2,tip:"安装前现场勘测"},
+  {id:153,en:"All our installations comply with ECG standards and SON regulations — you'll receive a certificate of compliance.",zh:"我们所有的安装都符合ECG标准和SON法规——您将获得合规证书。",cat:"Installation",stars:3,tip:"加纳本地合规要求"},
+  {id:154,en:"We offer a free post-installation inspection within 30 days to ensure everything is running smoothly.",zh:"我们在安装后30天内提供免费复检，确保一切运行顺畅。",cat:"Installation",stars:2,tip:"安装后免费复检"},
+  {id:155,en:"The installation team will route all cabling neatly and hide wires behind conduits for a clean finish.",zh:"安装团队会整齐布线，电线藏在导管后面，外观整洁。",cat:"Installation",stars:1,tip:"美观布线承诺"},
+  {id:156,en:"After installation, we'll walk you through the system operation and show you how to read the monitoring display.",zh:"安装后，我们会带您了解系统操作，教您如何读取监控显示屏。",cat:"Installation",stars:2,tip:"客户培训"},
+  {id:157,en:"Our technicians are factory-certified and undergo annual safety training.",zh:"我们的技师经过工厂认证，并接受年度安全培训。",cat:"Installation",stars:2,tip:"资质背书"},
+  {id:158,en:"If you ever need to expand your system later, we design all installations with future expansion in mind.",zh:"如果您以后需要扩展系统，我们所有安装设计都考虑到未来扩展。",cat:"Installation",stars:2,tip:"预留扩展空间"},
+  {id:159,en:"We use MC4 connectors which are the industry standard — reliable, weatherproof, and easy to maintain.",zh:"我们使用MC4连接器，这是行业标准——可靠、防水、易维护。",cat:"Installation",stars:2,tip:"组件质量说明"},
+  {id:160,en:"The installation includes grounding and earthing, which is critical for safety in our climate.",zh:"安装包括接地和接零，在我们的气候条件下对安全至关重要。",cat:"Installation",stars:3,tip:"安全接地重要性"},
+  {id:161,en:"Once installed, the system requires minimal maintenance — just an annual cleaning of the panels.",zh:"安装后，系统只需极少维护——每年清洁一次面板即可。",cat:"Installation",stars:1,tip:"低维护需求"},
+  {id:162,en:"We provide a comprehensive handover document with all system specifications, warranty details, and contact information.",zh:"我们提供全面的移交文件，包含所有系统规格、保修详情和联系信息。",cat:"Installation",stars:2,tip:"移交文档完整性"},
+  {id:163,en:"The installation process won't disrupt your daily life — our team works efficiently and cleans up after themselves.",zh:"安装过程不会干扰您的日常生活——我们的团队高效工作并在完成后清理现场。",cat:"Installation",stars:1,tip:"减少客户顾虑"},
+  {id:164,en:"We offer a 10-year workmanship warranty on all installations — if anything goes wrong with the installation, we fix it free.",zh:"我们对所有安装提供10年工艺保修——如果安装出现问题，我们免费修复。",cat:"Installation",stars:3,tip:"安装质量长期保障"}
+];
+
+const catNames = {
+  "Opening":"开场接待","Needs Discovery":"需求挖掘","Feature-Benefit":"特性-利益介绍",
+  "Comparison":"竞品对比","Price Talk":"价格沟通","Urgency & Promotion":"紧迫感与促销",
+  "Handling Rejection":"处理拒绝异议","Follow-up":"售后跟进",
+  "Tech Consultation":"技术咨询","Solar Systems":"太阳能系统",
+  "Energy Storage":"储能方案","Installation":"安装售后"
+};
+const catIcon = {
+  "Opening":"&#128075;","Needs Discovery":"&#128269;","Feature-Benefit":"&#11088;",
+  "Comparison":"&#9878;","Price Talk":"&#128176;","Urgency & Promotion":"&#9200;",
+  "Handling Rejection":"&#128170;","Follow-up":"&#128231;"
+};
+const catClass = {
+  "Opening":"cat-opening","Needs Discovery":"cat-needs","Feature-Benefit":"cat-feature",
+  "Comparison":"cat-comparison","Price Talk":"cat-price","Urgency & Promotion":"cat-urgency",
+  "Handling Rejection":"cat-objection","Follow-up":"cat-followup"
+};
+
+// ==================== STATE ====================
+const LS_PREFIX = "marvis_sales_en_";
+let currentMode = "learn";
+let currentCat = "all";
+let currentStars = [];
+let quizState = null;
+let searchQuery = "";
+let searchTimer = null;
+let speechRate = lsGet("speechRate", 0.9);
+let collapsedCards = lsGet("collapsedCards", {});
+let flippedCards = lsGet("flippedCards", {});
+
+function lsGet(k, def) {
+  try {
+    const v = localStorage.getItem(LS_PREFIX + k);
+    if (v === null) return def;
+    try {
+      return JSON.parse(v);
+    } catch(parseErr) {
+      console.warn("localStorage数据损坏，已重置: " + LS_PREFIX + k, parseErr);
+      localStorage.removeItem(LS_PREFIX + k);
+      return def;
+    }
+  } catch(e) {
+    return def;
+  }
+}
+function lsSet(k, v) {
+  try { localStorage.setItem(LS_PREFIX + k, JSON.stringify(v)); } catch(e) {}
+}
+
+function getMastered() { return lsGet("mastered", {}); }
+function setMastered(id, val) {
+  const m = getMastered(); if (val) m[id] = true; else delete m[id]; lsSet("mastered", m);
+  if (val) recordActivity();
+  updateStats();
+}
+function getReview() { return lsGet("review", {}); }
+function setReview(id, val) {
+  const r = getReview(); if (val) r[id] = true; else delete r[id]; lsSet("review", r); updateStats();
+}
+function getFavorites() { return lsGet("favorites", []); }
+function toggleFavorite(id) {
+  let f = getFavorites(); const idx = f.indexOf(id);
+  if (idx > -1) f.splice(idx, 1); else f.push(id);
+  lsSet("favorites", f); if (currentMode === "favorites") render();
+}
+
+// ==================== THEME ====================
+function setTheme(theme) {
+  if (theme === "duolingo") {
+    document.body.removeAttribute("data-theme");
+  } else {
+    document.body.setAttribute("data-theme", theme);
+  }
+  document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+  const btn = document.querySelector('.theme-btn[data-theme="' + theme + '"]');
+  if (btn) btn.classList.add("active");
+  lsSet("theme", theme);
+}
+function loadTheme() {
+  const t = lsGet("theme", "duolingo");
+  setTheme(t);
+}
+
+// ==================== SEARCH ====================
+function onSearchInput() {
+  clearTimeout(searchTimer);
+  const inp = document.getElementById("search-input");
+  const clr = document.getElementById("search-clear");
+  searchTimer = setTimeout(() => {
+    searchQuery = inp.value.trim();
+    clr.classList.toggle("visible", searchQuery.length > 0);
+    render();
+  }, 200);
+}
+function clearSearch() {
+  const inp = document.getElementById("search-input");
+  inp.value = "";
+  searchQuery = "";
+  document.getElementById("search-clear").classList.remove("visible");
+  render();
+}
+
+// ==================== FILTER ====================
+function filteredSentences() {
+  let arr = sentences;
+  if (currentCat !== "all") arr = arr.filter(s => s.cat === currentCat);
+  if (currentStars.length > 0) arr = arr.filter(s => currentStars.includes(s.stars));
+  if (searchQuery) {
+    const q = searchQuery.toLowerCase();
+    arr = arr.filter(s => s.en.toLowerCase().includes(q) || s.zh.includes(q));
+  }
+  return arr;
+}
+
+function highlightText(text) {
+  if (!searchQuery) return text;
+  const esc = searchQuery.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');
+  const re = new RegExp('(' + esc + ')', 'gi');
+  return text.replace(re, '<mark style="background:var(--accent);color:var(--btn-text-on-accent);padding:0 2px;border-radius:2px;">$1</mark>');
+}
+
+// ==================== HEATMAP ====================
+function getHeatmap() { return lsGet("heatmap", {}); }
+function recordActivity() {
+  const hm = getHeatmap();
+  const today = new Date().toISOString().slice(0, 10);
+  hm[today] = (hm[today] || 0) + 1;
+  lsSet("heatmap", hm);
+}
+function recordQuizActivity() {
+  const hm = getHeatmap();
+  const today = new Date().toISOString().slice(0, 10);
+  hm[today] = (hm[today] || 0) + 1;
+  lsSet("heatmap", hm);
+}
+function getHeatmapLevel(count) {
+  if (!count || count === 0) return 0;
+  if (count <= 2) return 1;
+  if (count <= 5) return 2;
+  if (count <= 8) return 3;
+  return 4;
+}
+
+function renderHeatmap() {
+  const hm = getHeatmap();
+  const today = new Date();
+  let html = '<div class="heatmap-wrap"><div class="hm-title">学习热力图(近12周)</div>';
+  html += '<div class="heatmap-grid">';
+  for (let w = 11; w >= 0; w--) {
+    html += '<div class="heatmap-week">';
+    for (let d = 0; d < 7; d++) {
+      const date = new Date(today);
+      date.setDate(date.getDate() - (w * 7 + (6 - d)));
+      const ds = date.toISOString().slice(0, 10);
+      const count = hm[ds] || 0;
+      const lvl = getHeatmapLevel(count);
+      html += '<div class="heatmap-cell l' + lvl + '" title="' + ds + ': ' + count + '\u6b21\u5b66\u4e60"></div>';
+    }
+    html += '</div>';
+  }
+  html += '</div>';
+  html += '<div class="heatmap-legend"><span>Less</span>';
+  for (let i = 0; i <= 4; i++) {
+    html += '<span class="heatmap-cell l' + i + '" style="width:11px;height:11px;"></span>';
+  }
+  html += '<span>More</span></div></div>';
+  return html;
+}
+
+// ==================== STREAK ====================
+function getStreakData() { return lsGet("streak", { dates: [], lastDate: "" }); }
+function checkInToday() {
+  const sd = getStreakData();
+  const today = new Date().toISOString().slice(0, 10);
+  if (sd.lastDate === today) return sd;
+  if (!sd.dates.includes(today)) sd.dates.push(today);
+  sd.lastDate = today;
+  if (sd.dates.length > 60) sd.dates = sd.dates.slice(-60);
+  lsSet("streak", sd);
+  return sd;
+}
+function calcStreak(sd) {
+  if (!sd.dates.length) return 0;
+  const sorted = [...sd.dates].sort().reverse();
+  let streak = 0;
+  const today = new Date();
+  for (let i = 0; i < sorted.length; i++) {
+    const d = new Date(sorted[i]);
+    const diff = Math.floor((today - d) / 86400000);
+    if (diff === i) streak++;
+    else break;
+  }
+  return streak;
+}
+function last7Days(sd) {
+  const result = [];
+  const today = new Date();
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(today);
+    d.setDate(d.getDate() - i);
+    const ds = d.toISOString().slice(0, 10);
+    result.push({ date: ds, label: d.toLocaleDateString('zh-CN', { weekday: 'short' }), checked: sd.dates.includes(ds) });
+  }
+  return result;
+}
+
+// ==================== PROGRESS RING ====================
+function renderProgressRing(pct) {
+  const r = 48, circ = 2 * Math.PI * r;
+  const offset = circ * (1 - pct / 100);
+  return '<svg width="120" height="120" viewBox="0 0 120 120">' +
+    '<circle cx="60" cy="60" r="' + r + '" fill="none" stroke="var(--bg-hover)" stroke-width="8"/>' +
+    '<circle cx="60" cy="60" r="' + r + '" fill="none" stroke="var(--accent)" stroke-width="8" ' +
+    'stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + offset.toFixed(1) + '" stroke-linecap="round" ' +
+    'transform="rotate(-90 60 60)" style="transition: stroke-dashoffset 0.8s ease;"/>' +
+    '<text x="60" y="60" text-anchor="middle" dy="0.35em" fill="var(--accent)" font-size="24" font-weight="700">' + pct + '%</text>' +
+    '</svg>';
+}
+
+// ==================== MODE TABS ====================
+function renderModeTabs(activeMode) {
+  const modes = [
+    { key: 'learn', label: '学习模式' },
+    { key: 'quiz', label: '测验模式' },
+    { key: 'dashboard', label: '进度仪表盘' },
+    { key: 'favorites', label: '收藏夹' }
+  ];
+  let html = '<div class="content-tabs">';
+  modes.forEach(m => {
+    html += '<button class="content-tab' + (m.key === activeMode ? ' active' : '') + '" onclick="switchMode(\'' + m.key + '\')">' + m.label + '</button>';
+  });
+  html += '</div>';
+  return html;
+}
+
+// ==================== ACHIEVEMENT BADGES ====================
+const badgeDefs = [
+  { id: "beginner", icon: "&#127793;", name: "初学者", desc: "首次标记掌握", check: () => Object.keys(getMastered()).length >= 1 },
+  { id: "scholar", icon: "&#128218;", name: "好学者", desc: "掌握 20 条", check: () => Object.keys(getMastered()).length >= 20 },
+  { id: "focus", icon: "&#127919;", name: "专注者", desc: "掌握 50 条", check: () => Object.keys(getMastered()).length >= 50 },
+  { id: "streaker", icon: "&#128293;", name: "坚持者", desc: "连续打卡 7 天", check: () => calcStreak(checkInToday()) >= 7 },
+  { id: "master", icon: "&#128142;", name: "大师级", desc: "掌握 100 条", check: () => Object.keys(getMastered()).length >= 100 }
+];
+
+function getBadges() { return lsGet("badges", []); }
+function checkBadges() {
+  const existing = getBadges();
+  let updated = [...existing];
+  let newlyUnlocked = [];
+  badgeDefs.forEach(bd => {
+    if (!updated.includes(bd.id) && bd.check()) {
+      updated.push(bd.id);
+      newlyUnlocked.push(bd);
+    }
+  });
+  if (newlyUnlocked.length > 0) {
+    lsSet("badges", updated);
+    newlyUnlocked.forEach(bd => {
+      toast("&#127881; 成就解锁：" + bd.name + " - " + bd.desc);
+    });
+  }
+  return updated;
+}
+
+function renderBadges() {
+  const unlocked = getBadges();
+  let html = '<div class="badges-wrap"><div class="badges-title">成就徽章</div><div class="badges-row">';
+  badgeDefs.forEach(bd => {
+    const isUnlocked = unlocked.includes(bd.id);
+    html += '<div class="badge-item ' + (isUnlocked ? 'unlocked' : 'locked') + '" title="' + bd.desc + '">' +
+      '<div class="badge-icon">' + bd.icon + '</div>' +
+      '<div class="badge-name">' + bd.name + '</div></div>';
+  });
+  html += '</div></div>';
+  return html;
+}
+
+// ==================== SRS (Spaced Repetition) ====================
+const SRS_OPTIONS = [
+  { key: "1min", label: "1分钟后", ms: 60 * 1000 },
+  { key: "10min", label: "10分钟后", ms: 10 * 60 * 1000 },
+  { key: "1day", label: "1天后", ms: 24 * 60 * 60 * 1000 },
+  { key: "mastered", label: "已掌握", ms: -1 }
+];
+
+function getSRS() { return lsGet("srs", {}); }
+function setSRSItem(id, key, ms) {
+  const srs = getSRS();
+  if (ms === -1) {
+    srs[id] = { due: -1, key: key, label: SRS_OPTIONS.find(o => o.key === key).label };
+  } else {
+    srs[id] = { due: Date.now() + ms, key: key, label: SRS_OPTIONS.find(o => o.key === key).label };
+  }
+  lsSet("srs", srs);
+  render();
+}
+
+function getDueSRSItems() {
+  const srs = getSRS();
+  const now = Date.now();
+  const due = [];
+  Object.keys(srs).forEach(id => {
+    if (srs[id].due > 0 && srs[id].due <= now) {
+      due.push({ id: parseInt(id), ...srs[id] });
+    }
+  });
+  return due;
+}
+
+// ==================== RENDER ====================
+function render() {
+  if (currentMode === "learn") renderLearn();
+  else if (currentMode === "quiz") renderQuiz();
+  else if (currentMode === "dashboard") renderDashboard();
+  else if (currentMode === "favorites") renderFavorites();
+  updateStats();
+}
+
+function breadcrumbHtml(mode, cat) {
+  const modeNames = { learn: "学习模式", quiz: "测验模式", dashboard: "进度仪表盘", favorites: "收藏夹" };
+  const catName = cat !== "all" ? catNames[cat] || cat : "";
+  let h = '<div class="breadcrumb">';
+  h += '<a onclick="goHome()">首页</a>';
+  h += ' <span class="sep">&#8250;</span> ';
+  if (catName) {
+    h += '<a onclick="switchMode(\'' + mode + '\')">' + modeNames[mode] + '</a>';
+    h += ' <span class="sep">&#8250;</span> ';
+    h += '<span class="current">' + catName + '</span>';
+  } else {
+    h += '<span class="current">' + modeNames[mode] + '</span>';
+  }
+  h += '</div>';
+  return h;
+}
+
+function updateStats() {
+  const mastered = getMastered();
+  const pct = Math.round((Object.keys(mastered).length / sentences.length) * 100);
+  document.getElementById("sidebar-ring").innerHTML = renderProgressRing(pct);
+  document.getElementById("stat-review").textContent = Object.keys(getReview()).length;
+
+  document.querySelectorAll(".sidebar-item").forEach(el => {
+    const cat = el.dataset.cat;
+    if (cat === "__home__") {
+      el.classList.toggle("active", currentMode === "dashboard" && currentCat === "all");
+    } else {
+      el.classList.toggle("active", cat === currentCat);
+    }
+  });
+
+  Object.keys(catNames).forEach(cat => {
+    const total = sentences.filter(s => s.cat === cat).length;
+    const mCount = sentences.filter(s => s.cat === cat && mastered[s.id]).length;
+    const el = document.getElementById("count-" + cat);
+    if (el) el.textContent = mCount + "/" + total;
+  });
+  const allM = Object.keys(mastered).length;
+  document.getElementById("count-all").textContent = allM + "/" + sentences.length;
+}
+
+// ==================== FLIP ====================
+function toggleFlip(id, event) {
+  if (event) event.stopPropagation();
+  flippedCards[id] = !flippedCards[id];
+  lsSet("flippedCards", flippedCards);
+  const card = document.getElementById("card-" + id);
+  if (card) card.classList.toggle("flipped", flippedCards[id]);
+}
+
+// ==================== CARD HTML ====================
+function cardHtml(s, mastered, review, favs) {
+  const isM = mastered[s.id], isR = review[s.id], isF = favs.includes(s.id);
+  const isCollapsed = collapsedCards[s.id];
+  const isFlipped = flippedCards[s.id];
+  const starsHtml = '\u2605'.repeat(s.stars) + '\u2606'.repeat(3 - s.stars);
+  const enHighlighted = highlightText(s.en);
+  const zhHighlighted = highlightText(s.zh);
+
+  const srsData = getSRS();
+  const srsItem = srsData[s.id];
+  const activeSRSKey = srsItem ? srsItem.key : null;
+
+  return '<div class="card' + (isCollapsed ? ' collapsed' : '') + (isFlipped ? ' flipped' : '') + '" id="card-' + s.id + '">' +
+    '<div class="card-header">' +
+    '<span class="card-cat ' + catClass[s.cat] + '">' + catNames[s.cat] + '</span>' +
+    '<span class="card-stars">' + starsHtml + '</span>' +
+    '<span style="font-size:0.65rem;color:var(--text-muted);cursor:pointer;margin-left:auto;" onclick="toggleCard(' + s.id + ')" title="' + (isCollapsed ? '展开' : '折叠') + '">' + (isCollapsed ? '&#9654; 展开' : '&#9660; 折叠') + '</span>' +
+    '</div>' +
+    '<div class="card-flip"><div class="card-flip-inner">' +
+    '<div class="card-front">' +
+    '<div class="card-eng" onclick="toggleFlip(' + s.id + ', event)">' + enHighlighted + '</div>' +
+    '<button class="flip-hint" onclick="toggleFlip(' + s.id + ', event)">&#128260; 点击翻转查看中文释义</button>' +
+    '</div>' +
+    '<div class="card-back">' +
+    '<div class="card-chn">' + zhHighlighted + '</div>' +
+    '<div class="card-tip">&#128161; ' + s.tip + '</div>' +
+    '<button class="flip-hint" onclick="toggleFlip(' + s.id + ', event)">&#128260; 点击翻转查看英文原文</button>' +
+    '</div>' +
+    '</div></div>' +
+    '<div class="card-actions">' +
+    '<button class="btn-xs btn-mastered' + (isM ? ' active' : '') + '" onclick="toggleMastered(' + s.id + ')">' + (isM ? '&#10003; 已掌握' : '标记已掌握') + '</button>' +
+    '<button class="btn-xs btn-review' + (isR ? ' active' : '') + '" onclick="toggleReview(' + s.id + ')">' + (isR ? '&#9888; 需复习' : '需复习') + '</button>' +
+    '<button class="btn-xs btn-fav' + (isF ? ' active' : '') + '" onclick="toggleFavorite(' + s.id + ');render()">' + (isF ? '&#9829;' : '收藏') + '</button>' +
+    '<button class="btn-xs btn-copy" id="copy-btn-' + s.id + '" onclick="copySentence(' + s.id + ')">&#128203; 复制</button>' +
+    '<button class="btn-xs" onclick="speakSentence(' + s.id + ')">&#128266; 朗读</button>' +
+    '<select class="btn-xs" style="background:var(--bg-card);color:var(--text-secondary);border:1px solid var(--border-light);border-radius:4px;padding:2px 4px;font-size:0.68rem;" onchange="setSpeechRate(this.value);speakSentence(' + s.id + ')" title="语速">' +
+    '<option value="0.7"' + (speechRate === 0.7 ? ' selected' : '') + '>0.7x</option>' +
+    '<option value="0.9"' + (speechRate === 0.9 ? ' selected' : '') + '>0.9x</option>' +
+    '<option value="1.1"' + (speechRate === 1.1 ? ' selected' : '') + '>1.1x</option>' +
+    '</select>' +
+    '<button class="btn-xs btn-flip" onclick="toggleFlip(' + s.id + ', event)">&#128260; 翻转</button>' +
+    '<span class="srs-btns">' +
+    SRS_OPTIONS.map(opt => '<button class="srs-btn' + (activeSRSKey === opt.key ? ' active-srs' : '') + '" onclick="setSRSItem(' + s.id + ',\'' + opt.key + '\',' + opt.ms + ')">' + (opt.key === 'mastered' ? '&#128190; ' : '&#9200; ') + opt.label + '</button>').join('') +
+    '</span>' +
+    '</div>' +
+    '</div>';
+}
+
+function toggleCard(id) {
+  collapsedCards[id] = !collapsedCards[id];
+  lsSet("collapsedCards", collapsedCards);
+  render();
+}
+
+function copySentence(id) {
+  const s = sentences.find(x => x.id === id);
+  if (!s) return;
+  navigator.clipboard.writeText(s.en + "\n" + s.zh).then(() => {
+    const btn = document.getElementById("copy-btn-" + id);
+    if (btn) {
+      const orig = btn.textContent;
+      btn.textContent = "\u2713 已复制";
+      btn.classList.add("copied");
+      setTimeout(() => { btn.textContent = orig; btn.classList.remove("copied"); }, 1500);
+    }
+  }).catch(() => toast("复制失败，请手动复制"));
+}
+
+function setSpeechRate(rate) {
+  speechRate = parseFloat(rate);
+  lsSet("speechRate", speechRate);
+}
+
+function speakSentence(id) {
+  const s = sentences.find(x => x.id === id);
+  if (s) speak(s.en);
+}
+
+// ==================== LEARN MODE ====================
+function renderLearn() {
+  const container = document.getElementById("main-content");
+  const arr = filteredSentences();
+  const mastered = getMastered();
+  const review = getReview();
+  const favs = getFavorites();
+
+  let html = breadcrumbHtml("learn", currentCat);
+  html += renderModeTabs("learn");
+  html += '<div class="filter-bar">';
+  html += '<span style="font-size:0.78rem;color:var(--text-muted);margin-right:4px;">难度:</span>';
+  [1,2,3].forEach(s => {
+    const active = currentStars.includes(s);
+    html += '<span class="filter-chip' + (active ? ' active' : '') + '" onclick="toggleStar(' + s + ')">' + '\u2605'.repeat(s) + '</span>';
+  });
+  if (currentStars.length > 0) {
+    html += '<span class="filter-chip" onclick="clearStars()" style="color:var(--danger);border-color:var(--danger)">清除</span>';
+  }
+  if (searchQuery) {
+    html += '<span class="filter-chip" onclick="clearSearch()" style="color:var(--danger);border-color:var(--danger)">清除搜索: \"' + searchQuery + '\"</span>';
+  }
+  html += '<span style="margin-left:auto;font-size:0.78rem;color:var(--text-muted)">共 ' + arr.length + ' 句</span>';
+  html += '</div>';
+
+  if (arr.length === 0) {
+    html += '<div class="empty-state"><div class="icon">&#128236;</div><p>没有匹配的例句</p></div>';
+  } else {
+    html += '<div class="card-grid">';
+    arr.forEach(s => { html += cardHtml(s, mastered, review, favs); });
+    html += '</div>';
+  }
+  container.innerHTML = html;
+  highlightModeBtn("learn");
+}
+
+// ==================== QUIZ MODE ====================
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function startQuiz() {
+  const pool = filteredSentences();
+  if (pool.length < 4) {
+    alert("例句太少，至少需要4句才能开始测验。请扩大筛选范围。");
+    return;
+  }
+  const selected = shuffle(pool).slice(0, Math.min(10, pool.length));
+  const direction = Math.random() > 0.5 ? "en2zh" : "zh2en";
+  const questions = selected.map(s => {
+    const distractors = shuffle(pool.filter(x => x.id !== s.id)).slice(0, 3);
+    const options = shuffle([s, ...distractors]);
+    return { sentence: s, direction, question: direction === "en2zh" ? s.en : s.zh, correctId: s.id, options, answered: false };
+  });
+  quizState = { questions, currentIdx: 0, score: 0, results: [] };
+  renderQuizQuestion();
+}
+
+function renderQuiz() {
+  const container = document.getElementById("main-content");
+  let html = breadcrumbHtml("quiz", currentCat);
+  html += renderModeTabs("quiz");
+
+  if (!quizState) {
+    html += '<div class="quiz-container">';
+    html += '<p style="font-size:1.05rem;margin-bottom:10px;">测验模式：随机抽取10题，中英互选，即时判分。</p>';
+    html += '<div class="filter-bar" style="margin-bottom:14px;">';
+    html += '<span style="font-size:0.78rem;color:var(--text-muted);margin-right:4px;">难度:</span>';
+    [1,2,3].forEach(s => {
+      const active = currentStars.includes(s);
+      html += '<span class="filter-chip' + (active ? ' active' : '') + '" onclick="toggleStar(' + s + ')">' + '\u2605'.repeat(s) + '</span>';
+    });
+    html += '</div>';
+    html += '<p style="color:var(--text-muted);margin-bottom:14px;">当前筛选范围：' + filteredSentences().length + ' 句</p>';
+    html += '<button class="btn btn-accent" onclick="startQuiz()">开始测验</button>';
+    html += '</div>';
+  } else {
+    html += renderQuizQuestionHtml();
+  }
+  container.innerHTML = html;
+  highlightModeBtn("quiz");
+}
+
+function renderQuizQuestionHtml() {
+  if (!quizState) return "";
+  const q = quizState.questions[quizState.currentIdx];
+  const isLast = quizState.currentIdx === quizState.questions.length - 1;
+  let html = '<div class="quiz-container">';
+  html += '<div class="quiz-progress">';
+  quizState.questions.forEach((qq, i) => {
+    let cls = "";
+    if (i < quizState.currentIdx) cls = quizState.results[i] ? "correct" : "wrong";
+    else if (i === quizState.currentIdx) cls = "current";
+    html += '<div class="quiz-dot ' + cls + '"></div>';
+  });
+  html += '<span style="font-size:0.76rem;color:var(--text-muted);margin-left:8px;">' + (quizState.currentIdx + 1) + '/' + quizState.questions.length + '</span>';
+  html += '</div>';
+  html += '<div style="font-size:0.73rem;color:var(--text-muted);margin-bottom:4px;">' + (q.direction === 'en2zh' ? '看英文选中文' : '看中文选英文') + '</div>';
+  html += '<div class="quiz-question">' + q.question + '</div>';
+  html += '<div class="quiz-options">';
+  q.options.forEach(opt => {
+    const label = q.direction === "en2zh" ? opt.zh : opt.en;
+    const extraClass = q.answered ? (opt.id === q.correctId ? 'correct' : '') : '';
+    const disabled = q.answered ? 'disabled' : '';
+    html += '<button class="quiz-option ' + extraClass + '" ' + disabled + ' onclick="answerQuiz(' + opt.id + ')">' + label + '</button>';
+  });
+  html += '</div>';
+  if (q.answered) {
+    const isCorrect = quizState.results[quizState.currentIdx];
+    html += '<div style="margin-top:12px;padding:10px;background:' + (isCorrect ? 'rgba(102,187,106,0.1)' : 'rgba(239,83,80,0.1)') + ';border-radius:var(--radius-sm);color:' + (isCorrect ? 'var(--success)' : 'var(--danger)') + ';font-weight:600;text-align:center;">';
+    html += isCorrect ? '&#10003; 回答正确！' : '&#10007; 回答错误';
+    html += '</div>';
+    html += '<div style="margin-top:8px;text-align:center;">';
+    html += '<button class="btn btn-accent btn-sm" onclick="' + (isLast ? 'finishQuiz()' : 'nextQuiz()') + '">' + (isLast ? '查看成绩' : '下一题') + '</button>';
+    html += '</div>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function renderQuizQuestion() {
+  if (currentMode !== "quiz") return;
+  document.getElementById("main-content").innerHTML = renderQuizQuestionHtml();
+}
+
+function answerQuiz(id) {
+  if (!quizState) return;
+  const q = quizState.questions[quizState.currentIdx];
+  if (q.answered) return;
+  q.answered = true;
+  const isCorrect = (id === q.correctId);
+  quizState.results.push(isCorrect);
+  if (isCorrect) quizState.score++;
+  renderQuizQuestion();
+}
+
+function nextQuiz() {
+  quizState.currentIdx++;
+  renderQuizQuestion();
+}
+
+function finishQuiz() {
+  recordQuizActivity();
+  checkBadges();
+  const total = quizState.questions.length;
+  const score = quizState.score;
+  const pct = Math.round((score / total) * 100);
+  let grade = pct >= 90 ? "优秀！你的销售英语已经非常扎实！" : pct >= 70 ? "良好！再加把劲就能更上一层楼。" : pct >= 50 ? "还需努力，建议回到学习模式多复习。" : "加油！多浏览例句库，坚持学习会有进步的。";
+  let html = '<div class="quiz-container"><div class="quiz-result">';
+  html += '<div class="score">' + score + ' / ' + total + '</div>';
+  html += '<p style="font-size:1.15rem;margin:6px 0;">正确率 ' + pct + '%</p>';
+  html += '<p style="color:var(--text-secondary);margin-bottom:14px;">' + grade + '</p>';
+  html += '<div style="margin-top:6px;">';
+  quizState.questions.forEach((qq, i) => {
+    const ok = quizState.results[i];
+    html += '<div style="padding:6px;margin:3px 0;background:var(--bg-card);border-radius:var(--radius-sm);text-align:left;font-size:0.83rem;">';
+    html += '<span style="color:' + (ok ? 'var(--success)' : 'var(--danger)') + ';">' + (ok ? '\u2713' : '\u2717') + '</span> ';
+    html += '<strong>' + qq.sentence.en + '</strong> \u2014 ' + qq.sentence.zh;
+    html += '</div>';
+  });
+  html += '</div>';
+  html += '<button class="btn btn-accent" onclick="quizState=null;renderQuiz()" style="margin-top:14px;">再来一次</button>';
+  html += '<button class="btn" onclick="switchMode(\'learn\')" style="margin-top:14px;margin-left:6px;">返回学习</button>';
+  html += '</div></div>';
+  document.getElementById("main-content").innerHTML = html;
+  quizState = null;
+}
+
+// ==================== DASHBOARD ====================
+function getDailyQuote() {
+  const today = new Date().toISOString().slice(0, 10);
+  let hash = 0;
+  for (let i = 0; i < today.length; i++) hash = ((hash << 5) - hash) + today.charCodeAt(i);
+  hash = Math.abs(hash);
+  const idx = hash % sentences.length;
+  return sentences[idx];
+}
+
+function exportReport() {
+  const m = getMastered();
+  const masteredSentences = sentences.filter(s => m[s.id]);
+  if (masteredSentences.length === 0) { toast("暂无已掌握例句可导出"); return; }
+  let txt = "Marvis 英语销售表达 - 已掌握例句报告\n";
+  txt += "导出日期: " + new Date().toISOString().slice(0, 10) + "\n";
+  txt += "=".repeat(50) + "\n\n";
+  masteredSentences.forEach(s => {
+    txt += "[" + catNames[s.cat] + "] \u2605" + s.stars + "\n";
+    txt += "EN: " + s.en + "\n";
+    txt += "ZH: " + s.zh + "\n\n";
+  });
+  const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "marvis-sales-report-" + new Date().toISOString().slice(0, 10) + ".txt";
+  a.click();
+  URL.revokeObjectURL(url);
+  toast("报告已下载");
+}
+
+function renderDashboard() {
+  const container = document.getElementById("main-content");
+  const mastered = getMastered();
+  const review = getReview();
+  const total = sentences.length;
+  const mCount = Object.keys(mastered).length;
+  const rCount = Object.keys(review).length;
+  const overallPct = Math.round((mCount / total) * 100);
+  const favCount = getFavorites().length;
+  const quote = getDailyQuote();
+  const isFav = getFavorites().includes(quote.id);
+
+  const sd = checkInToday();
+  const streak = calcStreak(sd);
+  const days7 = last7Days(sd);
+
+  let html = breadcrumbHtml("dashboard", "all");
+  html += renderModeTabs("dashboard");
+
+  // Daily Quote
+  html += '<div class="daily-quote">';
+  html += '<div class="dq-label">每日一句 Daily Quote</div>';
+  html += '<div class="dq-en">' + quote.en + '</div>';
+  html += '<div class="dq-zh">' + quote.zh + '</div>';
+  html += '<div class="dq-meta">';
+  html += '<span class="dq-cat">' + catNames[quote.cat] + '</span>';
+  html += '<button class="btn-xs" onclick="speakSentence(' + quote.id + ')">&#128266; 朗读</button>';
+  html += '<button class="btn-xs btn-fav' + (isFav ? ' active' : '') + '" onclick="toggleFavorite(' + quote.id + ');renderDashboard();">' + (isFav ? '&#9829;' : '收藏') + '</button>';
+  html += '</div></div>';
+
+  // Streak
+  html += '<div class="streak-row" style="margin-bottom:4px;">';
+  html += '<span class="streak-count">' + streak + '</span><span class="streak-label">天连续学习</span>';
+  html += '<div class="streak-dots">';
+  days7.forEach(d => {
+    html += '<div class="streak-dot' + (d.checked ? ' checked' : '') + '" title="' + d.date + '">' + d.label + '</div>';
+  });
+  html += '</div></div>';
+
+  // Heatmap
+  html += renderHeatmap();
+
+  html += '<h4 style="margin-bottom:2px;margin-top:8px;">学习进度仪表盘</h4>';
+  html += '<div class="dashboard">';
+  html += '<div class="dash-card"><div style="display:flex;justify-content:center;">' + renderProgressRing(overallPct) + '</div><div class="dash-label">总体掌握率</div></div>';
+  html += '<div class="dash-card"><div class="dash-value">' + mCount + '</div><div class="dash-label">已掌握 / ' + total + ' 总</div></div>';
+  html += '<div class="dash-card"><div class="dash-value" style="color:var(--warning)">' + rCount + '</div><div class="dash-label">待复习</div></div>';
+  html += '<div class="dash-card"><div class="dash-value" style="color:var(--danger)">' + favCount + '</div><div class="dash-label">收藏夹</div></div>';
+  html += '</div>';
+
+  // Badges
+  html += renderBadges();
+
+  // Export button
+  html += '<div style="margin-bottom:8px;">';
+  html += '<button class="btn btn-sm" onclick="exportReport()">&#128229; 导出学习报告</button>';
+  html += '</div>';
+
+  // SRS Due
+  const dueItems = getDueSRSItems();
+  if (dueItems.length > 0) {
+    html += '<div class="srs-due-section"><h4>&#9200; 间隔复习提醒 \u2014 到期复习</h4>';
+    dueItems.forEach(item => {
+      const s = sentences.find(x => x.id === item.id);
+      if (s) {
+        html += '<div class="srs-due-item">' +
+          '<span style="color:var(--warning);font-weight:600;">&#9200;</span>' +
+          '<span style="flex:1;"><strong>' + s.en + '</strong> \u2014 ' + s.zh + '</span>' +
+          '<span style="font-size:0.7rem;color:var(--text-muted);">' + item.label + '</span>' +
+          '<button class="btn-xs btn-accent" onclick="setSRSItem(' + item.id + ',\'mastered\',-1);renderDashboard();">已复习</button>' +
+          '</div>';
+      }
+    });
+    html += '</div>';
+  }
+
+  html += '<h4 style="margin-top:4px;">各类别掌握情况</h4>';
+  html += '<div class="cat-progress-list">';
+  Object.keys(catNames).forEach(cat => {
+    const catTotal = sentences.filter(s => s.cat === cat).length;
+    const catM = sentences.filter(s => s.cat === cat && mastered[s.id]).length;
+    const pct = Math.round((catM / catTotal) * 100);
+    html += '<div class="cat-progress-item">' +
+      '<span style="font-size:0.95rem;">' + catIcon[cat] + '</span>' +
+      '<span class="cp-name">' + catNames[cat] + '</span>' +
+      '<span class="cp-pct">' + pct + '%</span>' +
+      '<div class="cp-bar"><div class="cp-bar-fill" style="width:' + pct + '%"></div></div>' +
+      '</div>';
+  });
+  html += '</div>';
+
+  if (rCount > 0) {
+    html += '<h4 style="margin-top:12px;">待复习例句</h4>';
+    html += '<div class="card-grid">';
+    sentences.filter(s => review[s.id]).forEach(s => {
+      html += cardHtml(s, mastered, review, getFavorites());
+    });
+    html += '</div>';
+  }
+
+  container.innerHTML = html;
+  highlightModeBtn("dashboard");
+}
+
+// ==================== FAVORITES ====================
+function renderFavorites() {
+  const container = document.getElementById("main-content");
+  const favs = getFavorites();
+  const mastered = getMastered();
+  const review = getReview();
+  const favSentences = sentences.filter(s => favs.includes(s.id));
+
+  let html = breadcrumbHtml("favorites", "all");
+  html += renderModeTabs("favorites");
+  html += '<h4 style="margin-bottom:2px;">收藏夹（' + favSentences.length + ' 句）</h4>';
+
+  if (favSentences.length === 0) {
+    html += '<div class="empty-state"><div class="icon">&#9825;</div><p>还没有收藏任何例句。在学习模式中点击"收藏"按钮来添加。</p></div>';
+  } else {
+    html += '<div class="card-grid">';
+    favSentences.forEach(s => { html += cardHtml(s, mastered, review, favs); });
+    html += '</div>';
+  }
+  container.innerHTML = html;
+  highlightModeBtn("favorites");
+}
+
+// ==================== ACTIONS ====================
+function toggleMastered(id) {
+  const m = getMastered();
+  if (m[id]) { setMastered(id, false); setReview(id, false); toast("已取消掌握标记"); }
+  else { setMastered(id, true); setReview(id, false); toast("已标记为掌握 \u2713"); }
+  checkBadges();
+  render();
+}
+function toggleReview(id) {
+  const r = getReview();
+  if (r[id]) { setReview(id, false); toast("已取消复习标记"); }
+  else { setReview(id, true); setMastered(id, false); toast("已标记为需复习 \u26a0"); }
+  render();
+}
+function selectCategory(cat, el) {
+  currentCat = cat;
+  document.querySelectorAll(".sidebar-item").forEach(e => e.classList.remove("active"));
+  if (el) el.classList.add("active");
+  if (currentMode === "quiz") quizState = null;
+  render();
+}
+function goHome() {
+  currentMode = "dashboard";
+  currentCat = "all";
+  if (currentMode === "quiz") quizState = null;
+  render();
+}
+function toggleStar(s) {
+  const idx = currentStars.indexOf(s);
+  if (idx > -1) currentStars.splice(idx, 1); else currentStars.push(s);
+  if (currentMode === "quiz") quizState = null;
+  render();
+}
+function clearStars() {
+  currentStars = [];
+  if (currentMode === "quiz") quizState = null;
+  render();
+}
+function switchMode(mode) {
+  currentMode = mode;
+  if (mode === "quiz") quizState = null;
+  render();
+}
+function highlightModeBtn(mode) {
+  ["learn","quiz","dashboard","favorites"].forEach(m => {
+    const id = m === "learn" ? "btn-learn" : m === "quiz" ? "btn-quiz" : m === "dashboard" ? "btn-dash" : "btn-favs";
+    const btn = document.getElementById(id);
+    if (btn) {
+      btn.classList.toggle("btn-accent", m === mode);
+    }
+  });
+}
+function speak(text) {
+  if (!('speechSynthesis' in window)) { toast("您的浏览器不支持语音朗读"); return; }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = speechRate;
+  u.pitch = 1;
+  window.speechSynthesis.speak(u);
+}
+function toast(msg) {
+  const c = document.getElementById("toast-container");
+  const d = document.createElement("div");
+  d.className = "toast";
+  d.innerHTML = msg;
+  c.appendChild(d);
+  setTimeout(() => { d.remove(); }, 2200);
+}
+function toggleSidebar() {
+  const sb = document.getElementById("sidebar");
+  const ov = document.getElementById("overlay");
+  sb.classList.toggle("open");
+  ov.classList.toggle("show");
+}
+function toggleHelp() {
+  document.getElementById("help-modal").classList.toggle("show");
+}
+
+// ==================== KEYBOARD SHORTCUTS ====================
+document.addEventListener("keydown", (e) => {
+  const tag = document.activeElement && document.activeElement.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+  const key = e.key;
+  if (key === "1") { e.preventDefault(); switchMode("learn"); }
+  else if (key === "2") { e.preventDefault(); switchMode("quiz"); }
+  else if (key === "3") { e.preventDefault(); switchMode("dashboard"); }
+  else if (key === "4") { e.preventDefault(); switchMode("favorites"); }
+  else if (key === "Escape") { e.preventDefault(); clearSearch(); if (quizState && currentMode === "quiz") { quizState = null; render(); } }
+  else if (key === "?" && !e.shiftKey) { e.preventDefault(); toggleHelp(); }
+  else if (key === " " && currentMode === "learn") {
+    e.preventDefault();
+    const cards = document.querySelectorAll(".card-eng");
+    if (cards.length > 0) {
+      const text = cards[0].textContent.trim();
+      if (text) speak(text);
+    }
+  }
+  else if ((key === "ArrowLeft" || key === "ArrowRight") && currentMode === "quiz" && quizState) {
+    e.preventDefault();
+    const q = quizState.questions[quizState.currentIdx];
+    if (!q.answered) return;
+    if (key === "ArrowRight" && quizState.currentIdx < quizState.questions.length - 1) nextQuiz();
+    else if (key === "ArrowLeft" && quizState.currentIdx > 0) { quizState.currentIdx--; renderQuizQuestion(); }
+  }
+});
+
+// ==================== SCROLL TO TOP ====================
+window.addEventListener("scroll", () => {
+  const btn = document.getElementById("back-to-top");
+  btn.classList.toggle("visible", window.scrollY > 300);
+});
+
+// ==================== INIT ====================
+document.addEventListener("DOMContentLoaded", () => {
+  loadTheme();
+  checkInToday();
+  checkBadges();
+  render();
+});
+document.addEventListener("click", (e) => {
+  if (e.target.closest(".sidebar-item") && window.innerWidth <= 768) {
+    setTimeout(toggleSidebar, 150);
+  }
+});
+
+</script>
+</body>
+</html>
